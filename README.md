@@ -9,7 +9,11 @@
 3. Das Spiel auswählen und auf **Laden** klicken. Mit der rechten Umschalttaste öffnest du das Menü wieder.
 4. Bei Kasane anmelden oder registrieren. Zur Registrierung den Zahlencode aus der Bestätigungsmail eingeben und einen Profilnamen wählen. Verwende ein eigenes Passwort für Kasane.
 
-Die Anmeldung erfordert eine Internetverbindung und gilt für die laufende Sitzung. Verwende Kasane nur in Welten, in denen der Einsatz erlaubt ist. Der Windows-Build ist unsigniert. Lass die Schutzfunktionen von Windows aktiviert.
+### Angemeldet bleiben
+
+Aktiviere auf deinem eigenen Windows-Konto beim Login oder bei der Codebestätigung **Angemeldet bleiben**. Beim nächsten Start prüft Kasane die Sitzung automatisch. Dein Passwort wird nicht gespeichert. **Chat → Freunde → Abmelden** entfernt die gespeicherte Anmeldung.
+
+Die Anmeldung erfordert eine Internetverbindung. Verwende Kasane nur in Welten, in denen der Einsatz erlaubt ist. Der Windows-Build ist unsigniert. Lass die Schutzfunktionen von Windows aktiviert.
 
 ## Dateien
 
