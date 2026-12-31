@@ -49,6 +49,25 @@ Gewänder, Capes, Schals, Charms und Flügel, eigens für Kasane gezeichnet. Neu
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="20%"><img src="bilder/tengu.jpg" width="100%" alt="Tengu, Rabenschwingen"></td>
+<td width="20%"><img src="bilder/raijin.jpg" width="100%" alt="Raijin, die Donnertrommeln"></td>
+<td width="20%"><img src="bilder/nami.jpg" width="100%" alt="Nami, die große Welle"></td>
+<td width="20%"><img src="bilder/hana.jpg" width="100%" alt="Hana, Kirschzweige"></td>
+<td width="20%"><img src="bilder/orizuru.jpg" width="100%" alt="Orizuru, der Papierkranich"></td>
+</tr>
+<tr>
+<td align="center"><b>Tengu</b><br>Rabenschwingen</td>
+<td align="center"><b>Raijin</b><br>die Donnertrommeln</td>
+<td align="center"><b>Nami</b><br>die große Welle</td>
+<td align="center"><b>Hana</b><br>Kirschzweige</td>
+<td align="center"><b>Orizuru</b><br>der Papierkranich</td>
+</tr>
+</table>
+
+![Sechs japanische Gewänder von vorn: Rōnin, Kitsune, Sakura, Koi, Nami und Kranich](bilder/portraets.jpg)
+
 ![Die Bekleidungsseite mit den japanischen Gewändern](bilder/bekleidung-shader.jpg)
 
 ## Ein Menü mit Aura
@@ -65,6 +84,8 @@ Die rechte Umschalttaste öffnet es. Such ein Modul, leg es auf eine Taste, fert
 - **Sicht und Welt:** Zoom, FreeLook, Wegpunkte, Lichtanzeige und vieles mehr.
 - **Freunde:** Chat mit Gruppen und Bildern, Pings in der Welt und Spielerkarten.
 - **Zwei Stile:** das Kasane-Menü oder einzelne, frei verschiebbare Fenster. Ein Klick auf **Kasane** oben links wechselt.
+
+![Der Fenster-Stil: einzelne Modulfenster vor dem Torii im Sonnenuntergang](bilder/fenster-stil.jpg)
 
 ![Vollmond zwischen den Phönixflügeln, dahinter das Torii bei Nacht](bilder/torii-nacht.jpg)
 
