@@ -294,3 +294,15 @@ body[data-route=kontakt] main{background:linear-gradient(90deg,#0b0a15 5%,#0b0a1
 .curtain:after{content:'';position:absolute;top:50%;left:-10%;width:120%;height:3px;transform:rotate(-12deg) scaleX(0);background:white;box-shadow:0 0 10px 4px #d8bfff,0 0 44px 15px #8655ff}
 .cut .curtain:after{animation:slice .42s ease-out}
 @keyframes slice{45%{transform:rotate(-12deg) scaleX(1);opacity:.95}100%{transform:rotate(-12deg) scaleX(1);opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+ .primary{position:relative;overflow:hidden}
+ .primary:after{content:"";position:absolute;inset:-40% auto -40% -50%;width:32%;background:linear-gradient(90deg,transparent,#ffffff73,transparent);transform:skewX(-22deg);pointer-events:none}
+ .primary:is(:hover,:focus-visible):after{animation:glint .62s ease-out}
+ @keyframes glint{to{transform:translateX(540%) skewX(-22deg)}}
+ .wings button[aria-pressed=true] img{animation:wingPop .32s ease-out}
+ @keyframes wingPop{from{transform:scale(.88)}60%{transform:scale(1.09)}}
+ #gallery[open] .viewer,#topbar.show nav,details[open] p{animation:enter .24s ease-out}
+ .textlink svg{transition:translate .2s ease-out}
+ .textlink:hover svg{translate:4px 0}
+ .circle:active,.btn:active{scale:.97}
+}
