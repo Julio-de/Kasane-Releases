@@ -306,3 +306,10 @@ body[data-route=kontakt] main{background:linear-gradient(90deg,#0b0a15 5%,#0b0a1
  .textlink:hover svg{translate:4px 0}
  .circle:active,.btn:active{scale:.97}
 }
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ nav a:hover:after{transform:translateX(-50%) scaleX(1.45)}
+ .wings button:hover{transform:translateY(-3px);border-color:#bca2ff95;box-shadow:0 6px 18px #9567ff24}
+ .thumb,.card strong{transition:border-color .25s,box-shadow .25s,color .25s}
+ .card:hover .thumb{border-color:#c3aaff99;box-shadow:0 0 24px #9567ff30}
+ .card:hover strong,summary:hover{color:var(--lilac)}
+}
