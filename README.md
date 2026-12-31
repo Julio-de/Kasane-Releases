@@ -10,7 +10,7 @@
 <h3><a href="https://github.com/Julio-de/Kasane-Releases/releases/latest/download/Kasane.exe">Kasane für Windows herunterladen</a></h3>
 
 Minecraft Java 26.3, 26.4 und 26.4.1 · Windows 10 und 11, x64<br>
-<a href="https://github.com/Julio-de/Kasane-Releases/releases">Alle Versionen und Betas</a> · <a href="#in-drei-schritten-im-spiel">Installation</a> · <a href="#wenn-etwas-nicht-klappt">Hilfe</a>
+<a href="https://julio-de.github.io/Kasane-Releases/"><b>Kasane-Website</b></a> · <a href="https://github.com/Julio-de/Kasane-Releases/releases">Alle Versionen und Betas</a> · <a href="#in-drei-schritten-im-spiel">Installation</a> · <a href="#wenn-etwas-nicht-klappt">Hilfe</a>
 
 </div>
 
