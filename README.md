@@ -1,32 +1,83 @@
-# Kasane für Windows
+<div align="center">
 
-**Minecraft Java Edition 26.3, 26.4 und 26.4.1** · Windows 10 oder 11 · x64
+<a href="https://github.com/Julio-de/Kasane-Releases/releases/latest">
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="bilder/kasane.jpg">
+<img src="bilder/kasane.gif" width="100%" alt="Kasane: ein Katana in violetter Aura, dahinter eine Pagode vor dem Vollmond">
+</picture>
+</a>
 
-[Kasane für Windows herunterladen](https://github.com/Julio-de/Kasane-Releases/releases/latest/download/Kasane.exe) · [Versionshinweise](https://github.com/Julio-de/Kasane-Releases/releases)
+<h3><a href="https://github.com/Julio-de/Kasane-Releases/releases/latest/download/Kasane.exe">Kasane für Windows herunterladen</a></h3>
 
-1. Kasane.exe herunterladen. Es ist eine einzige Datei, entpacken musst du nichts.
-2. Minecraft 26.3, 26.4 oder 26.4.1 starten, eine Welt betreten und Kasane.exe öffnen.
-3. Das Spiel auswählen und auf **Kasane laden** klicken. Mit der rechten Umschalttaste öffnest du das Menü.
-4. Für Chat und Freunde bei Kasane anmelden oder registrieren. Zur Registrierung den Zahlencode aus der Bestätigungsmail eingeben und einen Profilnamen wählen. Verwende ein eigenes Passwort für Kasane.
+Minecraft Java 26.3, 26.4 und 26.4.1 · Windows 10 und 11, x64<br>
+<a href="https://github.com/Julio-de/Kasane-Releases/releases">Alle Versionen und Betas</a> · <a href="#in-drei-schritten-im-spiel">Installation</a> · <a href="#wenn-etwas-nicht-klappt">Hilfe</a>
 
-### Update
+</div>
 
-Minecraft schließen, die neue Kasane.exe herunterladen und die alte ersetzen. Einstellungen und Anmeldung bleiben erhalten.
+<br>
 
-### Zwei Menü-Stile
+**重ね**, gesprochen *Kasane*, heißt übereinanderlegen. So nennt man in Japan die Farbschichten eines Kimonos, und Schmiede meinen damit die Stärke einer Klinge.
 
-Voreingestellt ist das Kasane-Menü. Ein Klick auf **Kasane** oben links oder **Mehr → Anzeige → Menü-Stil** wechselt zum Stil „Fenster“ mit einzelnen, verschiebbaren Fenstern.
+Genau so legt sich Kasane über dein Minecraft: ein eigenes Menü, ein HUD nach deinem Geschmack, Kleidung mit Flügeln, die sich bewegen, und ein Chat für deine Freunde. Eine einzige Datei, und dein Spiel sieht aus wie deins.
 
-### Angemeldet bleiben
+<br>
 
-Aktiviere auf deinem eigenen Windows-Konto beim Login oder bei der Codebestätigung **Angemeldet bleiben**. Beim nächsten Start prüft Kasane die Sitzung automatisch. Dein Passwort wird nicht gespeichert. **Chat → Konto → Abmelden** entfernt die gespeicherte Anmeldung.
+![Eine Figur mit ausgebreiteten Hōō-Flügeln unter Kirschbäumen im Sonnenuntergang](bilder/fluegel.jpg)
 
-### Wenn etwas nicht klappt
+## Trag, was sonst keiner trägt
+
+Gewänder, Capes, Schals, Charms und Flügel, eigens für Kasane gezeichnet. Neun Flügelpaare tragen japanische Motive, vom Phönix bis zum Kranich. Kasane-Freunde sehen dein Outfit auch auf fremden Servern.
+
+<table>
+<tr>
+<td width="33%"><img src="bilder/kyuubi.jpg" width="100%" alt="Kyūbi, neun Fuchsschweife mit blauen Flammen"></td>
+<td width="33%"><img src="bilder/ryuu.jpg" width="100%" alt="Ryū, blaugrüne Drachenflügel"></td>
+<td width="33%"><img src="bilder/sensu.jpg" width="100%" alt="Sensu, zwei große rote Fächer"></td>
+</tr>
+<tr>
+<td align="center"><b>Kyūbi</b><br>der neunschwänzige Fuchs</td>
+<td align="center"><b>Ryū</b><br>der Drache</td>
+<td align="center"><b>Sensu</b><br>die Fächer</td>
+</tr>
+</table>
+
+![Die Bekleidungsseite mit den japanischen Gewändern](bilder/bekleidung.jpg)
+
+## Ein Menü mit Aura
+
+Die rechte Umschalttaste öffnet es. Such ein Modul, leg es auf eine Taste, fertig.
+
+![Das Kasane-Menü mit den Modulspalten](bilder/menue.jpg)
+
+- **HUD:** Jede Anzeige einzeln verschieben, färben und in der Größe ändern, dazu ein eigenes Fadenkreuz.
+- **Sicht und Welt:** Zoom, FreeLook, Wegpunkte, Lichtanzeige und vieles mehr.
+- **Freunde:** Chat mit Gruppen und Bildern, Pings in der Welt und Spielerkarten.
+- **Zwei Stile:** das Kasane-Menü oder einzelne, frei verschiebbare Fenster. Ein Klick auf **Kasane** oben links wechselt.
+
+## In drei Schritten im Spiel
+
+1. [Kasane.exe herunterladen](https://github.com/Julio-de/Kasane-Releases/releases/latest/download/Kasane.exe). Entpacken musst du nichts.
+2. Minecraft 26.3, 26.4 oder 26.4.1 starten und eine Welt betreten.
+3. Kasane.exe öffnen, das Spiel auswählen und auf **Kasane laden** klicken.
+
+**Update:** Minecraft schließen, die neue Kasane.exe herunterladen und die alte ersetzen. Einstellungen und Anmeldung bleiben erhalten.
+
+<details>
+<summary><b>Konto für Chat und Freunde</b></summary>
+<br>
+
+Registriere dich im Spiel unter **Chat**, gib den Zahlencode aus der Bestätigungsmail ein und wähle einen Profilnamen. Nimm dafür ein eigenes Passwort, das du sonst nirgends benutzt.
+
+Mit **Angemeldet bleiben** prüft Kasane die Sitzung beim nächsten Start automatisch. Dein Passwort wird nicht gespeichert. **Chat → Konto → Abmelden** entfernt die gespeicherte Anmeldung. Für die Anmeldung brauchst du Internet.
+
+</details>
+
+## Wenn etwas nicht klappt
 
 Klicke im Startfenster auf **Bericht kopieren** und schick den Text mit.
 
-Die Anmeldung erfordert eine Internetverbindung. Verwende Kasane nur in Welten, in denen der Einsatz erlaubt ist. Der Windows-Build ist unsigniert. Lass die Schutzfunktionen von Windows aktiviert.
+Das Programm ist unsigniert, lass die Schutzfunktionen von Windows aktiviert. Verwende Kasane nur in Welten und auf Servern, auf denen der Einsatz erlaubt ist. Kasane gehört nicht zu Mojang oder Microsoft.
 
-## Dateien
+Die Datei liegt bei jeder Version unter **Assets**. Die automatischen „Source code“-Archive enthalten nur diese Seite und ihre Bilder.
 
-Unter **Assets** findest du **Kasane.exe**. Die automatischen „Source code“-Archive enthalten nur diese Hinweise.
+<div align="center"><br>von Julius</div>
