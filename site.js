@@ -28,9 +28,50 @@ function labelAudio(){
  sound.setAttribute('aria-pressed',String(audioOn));
  sound.querySelector('span').textContent=english?(audioOn?'Sound on':'Sound off'):(audioOn?'Sound an':'Sound aus');
 }
-sound.addEventListener('click',()=>{
+let context, gain, track, loading, turn=0;
+async function loadTrack(){
+ const parts=await Promise.all(Array.from({length:12},async (_,i)=>{
+  const response=await fetch('assets/sound/ambient/'+i+'.bin');
+  if(!response.ok)throw Error('Audio unavailable');
+  return response.arrayBuffer();
+ }));
+ const buffer=await context.decodeAudioData(await new Blob(parts).arrayBuffer());
+ track=context.createBufferSource();
+ track.buffer=buffer;
+ track.loop=true;
+ track.connect(gain);
+ track.start();
+}
+sound.addEventListener('click',async ()=>{
+ const id=++turn;
  audioOn=!audioOn;labelAudio();
- if(audioOn)play('klick');else Object.values(sounds).forEach(s=>s.pause());
+ if(!audioOn){
+  Object.values(sounds).forEach(s=>s.pause());
+  if(context)await context.suspend();
+  return;
+ }
+ try{
+  if(!context){
+   context=new AudioContext();
+   gain=context.createGain();
+   gain.connect(context.destination);
+  }
+  gain.gain.cancelScheduledValues(context.currentTime);
+  gain.gain.setValueAtTime(0,context.currentTime);
+  if(!track)sound.querySelector('span').textContent=english?'Loading…':'Lädt …';
+  await context.resume();
+  if(id!==turn)return;
+  loading??=loadTrack().catch(error=>{loading=null;throw error});
+  await loading;
+  if(id!==turn)return;
+  labelAudio();
+  gain.gain.setValueAtTime(0,context.currentTime);
+  gain.gain.linearRampToValueAtTime(.18,context.currentTime+1.05);
+ }catch{
+  if(id!==turn)return;
+  audioOn=false;labelAudio();
+  sound.querySelector('span').textContent=english?'Retry sound':'Ton erneut starten';
+ }
 });
 document.addEventListener('pointerover',e=>{
  const item=e.target.closest('button,a,summary');
@@ -55,7 +96,7 @@ document.addEventListener('click',e=>{
  if(!e.target.closest('#hamburger'))menu(false);
 });
 const links=all('nav a');
-function track(){
+function updateNavigation(){
  bar.classList.toggle('scrolled',scrollY>25);
  let active=links.filter(a=>$(a.hash).getBoundingClientRect().top<=innerHeight*.32).pop()||links[0];
  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)active=links.at(-1);
@@ -64,9 +105,9 @@ function track(){
   if(a===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
  });
 }
-window.addEventListener('scroll',track,{passive:true});
-window.addEventListener('resize',()=>{track();if(innerWidth>850)menu(false)});
-track();
+window.addEventListener('scroll',updateNavigation,{passive:true});
+window.addEventListener('resize',()=>{updateNavigation();if(innerWidth>850)menu(false)});
+updateNavigation();
 
 wings.forEach(([file,title],i)=>{
  const btn=document.createElement('button'),img=document.createElement('img');
@@ -122,7 +163,7 @@ function translate(lang){
  all('[data-label]').forEach(n=>n.setAttribute('aria-label',english?n.dataset.label:n.dataset.original));
  all('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
  language.querySelector('span').textContent=lang.toUpperCase();
- labelAudio();select(wing);track();
+ labelAudio();select(wing);updateNavigation();
 }
 const langFromURL=()=>new URL(location.href).searchParams.get('lang')==='en'?'en':'de';
 all('[data-lang]').forEach(b=>b.onclick=()=>{
