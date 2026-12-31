@@ -305,3 +305,17 @@ function placeControls(){
  else $('main').append(foot);
 }
 placeControls();
+
+const glowMode=matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
+const glow=document.createElement('div');
+glow.style.cssText='position:fixed;inset:0 auto auto 0;width:112px;height:112px;pointer-events:none;z-index:99;opacity:0;background:radial-gradient(circle,#bd86ff4d, #9854ff22 34%,transparent 70%);transition:transform 85ms ease-out,opacity .18s';
+document.body.append(glow);
+const hideGlow=()=>glow.style.opacity='0';
+window.addEventListener('pointermove',e=>{
+ if(!glowMode.matches||e.pointerType!=='mouse')return hideGlow();
+ glow.style.transform='translate3d('+(e.clientX-56)+'px,'+(e.clientY-56)+'px,0)';
+ glow.style.opacity='1';
+},{passive:true});
+document.documentElement.addEventListener('pointerleave',hideGlow);
+window.addEventListener('blur',hideGlow);
+glowMode.addEventListener('change',hideGlow);
