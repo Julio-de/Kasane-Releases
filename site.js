@@ -24,7 +24,30 @@ function play(name){
  clip.currentTime=0;
  clip.play().catch(()=>{});
 }
+const volume=$('#volume');
+try{
+ const saved=localStorage.getItem('kasane.musicVolume');
+ if(saved!==null && /^([0-9]{1,2}|100)$/.test(saved))volume.value=saved;
+}catch{}
+function showVolume(){
+ const value=volume.value+'%';
+ $('#volume-value').value=value;
+ volume.setAttribute('aria-valuetext',value);
+}
+showVolume();
+volume.addEventListener('input',()=>{
+ showVolume();
+ if(gain&&track&&audioOn){
+  const now=context.currentTime;
+  const current=gain.gain.value;
+  gain.gain.cancelScheduledValues(now);
+  gain.gain.setValueAtTime(current,now);
+  gain.gain.linearRampToValueAtTime(volume.valueAsNumber/100,now+.03);
+ }
+ try{localStorage.setItem('kasane.musicVolume',volume.value)}catch{}
+});
 function labelAudio(){
+ $('#volume-control').hidden=!audioOn;
  sound.setAttribute('aria-pressed',String(audioOn));
  sound.querySelector('span').textContent=english?(audioOn?'Sound on':'Sound off'):(audioOn?'Sound an':'Sound aus');
 }
@@ -66,7 +89,7 @@ sound.addEventListener('click',async ()=>{
   if(id!==turn)return;
   labelAudio();
   gain.gain.setValueAtTime(0,context.currentTime);
-  gain.gain.linearRampToValueAtTime(.18,context.currentTime+1.05);
+  gain.gain.linearRampToValueAtTime(volume.valueAsNumber/100,context.currentTime+1.05);
  }catch{
   if(id!==turn)return;
   audioOn=false;labelAudio();

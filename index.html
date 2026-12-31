@@ -14,8 +14,8 @@
 <link rel="icon" href="assets/img/fox.png">
 <link rel="preload" href="assets/img/dusk.webp" as="image" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/manrope.woff2">
-<link rel="stylesheet" href="styles.css">
-<script src="site.js?v=2" defer></script>
+<link rel="stylesheet" href="styles.css?v=3">
+<script src="site.js?v=3" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
@@ -78,6 +78,10 @@
   </div>
   <div class="wrap hero-foot">
    <button id="audio" aria-pressed="false"><svg><use href="#i-audio"/></svg><span>Sound aus</span></button>
+   <div id="volume-control" hidden>
+    <input id="volume" type="range" min="0" max="100" step="1" value="18" aria-label="Musiklautstärke" data-label="Music volume">
+    <output for="volume" id="volume-value">18%</output>
+   </div>
    <a href="#features" class="more" aria-label="Features"><svg><use href="#i-down"/></svg></a>
   </div>
  </section>
