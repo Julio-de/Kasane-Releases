@@ -57,7 +57,7 @@ Die rechte Umschalttaste öffnet es. Such ein Modul, leg es auf eine Taste, fert
 
 ![Das Kasane-Menü mit den Modulspalten](bilder/menue-shader.jpg)
 
-## Dein HUD, deine Regeln
+## Dein Spiel, deine Regeln
 
 ![Blick durch das Torii mit Pixelherz, Koordinaten, Tasten und eigenem Fadenkreuz](bilder/hud.jpg)
 
