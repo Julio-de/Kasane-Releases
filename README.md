@@ -22,37 +22,51 @@ Genau so legt sich Kasane über dein Minecraft: ein eigenes Menü, ein HUD nach 
 
 <br>
 
-![Eine Figur mit ausgebreiteten Hōō-Flügeln unter Kirschbäumen im Sonnenuntergang](bilder/fluegel.jpg)
+![Eine Figur mit Phönixflügeln auf einem Steg, vor ihr ein rotes Torii im Sonnenuntergang](bilder/torii-abend.jpg)
 
 ## Trag, was sonst keiner trägt
 
 Gewänder, Capes, Schals, Charms und Flügel, eigens für Kasane gezeichnet. Neun Flügelpaare tragen japanische Motive, vom Phönix bis zum Kranich. Kasane-Freunde sehen dein Outfit auch auf fremden Servern.
 
+![Fünf Figuren in verschiedenen Outfits nebeneinander vor dem Torii](bilder/gruppe.jpg)
+
 <table>
 <tr>
-<td width="33%"><img src="bilder/kyuubi.jpg" width="100%" alt="Kyūbi, neun Fuchsschweife mit blauen Flammen"></td>
-<td width="33%"><img src="bilder/ryuu.jpg" width="100%" alt="Ryū, blaugrüne Drachenflügel"></td>
-<td width="33%"><img src="bilder/sensu.jpg" width="100%" alt="Sensu, zwei große rote Fächer"></td>
+<td width="50%"><img src="bilder/hoo.jpg" width="100%" alt="Hōō, weit gespreizte Feuerflügel"></td>
+<td width="50%"><img src="bilder/kyuubi-shader.jpg" width="100%" alt="Kyūbi, neun Fuchsschweife mit blauen Flammen"></td>
 </tr>
 <tr>
+<td align="center"><b>Hōō</b><br>der Phönix</td>
 <td align="center"><b>Kyūbi</b><br>der neunschwänzige Fuchs</td>
+</tr>
+<tr>
+<td width="50%"><img src="bilder/ryuu-shader.jpg" width="100%" alt="Ryū, grüne Drachenflügel mit goldenem Rand"></td>
+<td width="50%"><img src="bilder/sensu-shader.jpg" width="100%" alt="Sensu, zwei große rote Fächer"></td>
+</tr>
+<tr>
 <td align="center"><b>Ryū</b><br>der Drache</td>
 <td align="center"><b>Sensu</b><br>die Fächer</td>
 </tr>
 </table>
 
-![Die Bekleidungsseite mit den japanischen Gewändern](bilder/bekleidung.jpg)
+![Die Bekleidungsseite mit den japanischen Gewändern](bilder/bekleidung-shader.jpg)
 
 ## Ein Menü mit Aura
 
 Die rechte Umschalttaste öffnet es. Such ein Modul, leg es auf eine Taste, fertig.
 
-![Das Kasane-Menü mit den Modulspalten](bilder/menue.jpg)
+![Das Kasane-Menü mit den Modulspalten](bilder/menue-shader.jpg)
+
+## Dein HUD, deine Regeln
+
+![Blick durch das Torii mit Pixelherz, Koordinaten, Tasten und eigenem Fadenkreuz](bilder/hud.jpg)
 
 - **HUD:** Jede Anzeige einzeln verschieben, färben und in der Größe ändern, dazu ein eigenes Fadenkreuz.
 - **Sicht und Welt:** Zoom, FreeLook, Wegpunkte, Lichtanzeige und vieles mehr.
 - **Freunde:** Chat mit Gruppen und Bildern, Pings in der Welt und Spielerkarten.
 - **Zwei Stile:** das Kasane-Menü oder einzelne, frei verschiebbare Fenster. Ein Klick auf **Kasane** oben links wechselt.
+
+![Vollmond zwischen den Phönixflügeln, dahinter das Torii bei Nacht](bilder/torii-nacht.jpg)
 
 ## In drei Schritten im Spiel
 
@@ -71,6 +85,8 @@ Registriere dich im Spiel unter **Chat**, gib den Zahlencode aus der Bestätigun
 Mit **Angemeldet bleiben** prüft Kasane die Sitzung beim nächsten Start automatisch. Dein Passwort wird nicht gespeichert. **Chat → Konto → Abmelden** entfernt die gespeicherte Anmeldung. Für die Anmeldung brauchst du Internet.
 
 </details>
+
+<sub>Die Spielbilder sind echte Aufnahmen mit Kasane und dem Shader <a href="https://modrinth.com/shader/complementary-reimagined">Complementary Reimagined</a>. Der Shader gehört nicht zu Kasane und ist nicht enthalten.</sub>
 
 ## Wenn etwas nicht klappt
 
