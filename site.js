@@ -401,3 +401,24 @@ function placeControls(){
  else $('main').append(foot);
 }
 placeControls();
+
+// A single composited glow, with no animation loop while the pointer is idle.
+const glowMode=matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
+const halo=document.createElement('div');
+halo.className='cursor-halo';
+document.body.append(halo);
+function hideHalo(){halo.style.opacity='0'}
+function moveHalo(e){
+ if(e.pointerType!=='mouse')return hideHalo();
+ halo.style.transform=`translate3d(${e.clientX-58}px,${e.clientY-58}px,0)`;
+ halo.style.opacity='1';
+}
+function syncHalo(){
+ hideHalo();
+ if(glowMode.matches)window.addEventListener('pointermove',moveHalo,{passive:true});
+ else window.removeEventListener('pointermove',moveHalo);
+}
+glowMode.addEventListener('change',syncHalo);
+document.documentElement.addEventListener('pointerleave',hideHalo);
+window.addEventListener('blur',hideHalo);
+syncHalo();
