@@ -40,7 +40,7 @@ Genau so legt sich Kasane über dein Minecraft: ein eigenes Menü, ein HUD nach 
 
 ## Trag, was sonst keiner trägt
 
-Gewänder, Capes, Schals, Charms und Flügel, eigens für Kasane gezeichnet. Neun Flügelpaare tragen japanische Motive, vom Phönix bis zum Kranich. Kasane-Freunde sehen dein Outfit auch auf fremden Servern.
+Gewänder, Capes, Schals, Charms und Flügel, eigens für Kasane gezeichnet. Neun Flügelpaare tragen japanische Motive, vom Phönix bis zum Kranich. Dazu kommen ein Katana am Gürtel, ein Bogen auf dem Rücken und ein Kabuto auf dem Kopf. Kasane-Freunde sehen dein Outfit auch auf fremden Servern.
 
 ![Fünf Figuren in verschiedenen Outfits nebeneinander vor dem Torii](bilder/gruppe.jpg)
 
@@ -97,6 +97,7 @@ Die rechte Umschalttaste öffnet es. Such ein Modul, leg es auf eine Taste, fert
 - **HUD:** Jede Anzeige einzeln verschieben, färben und in der Größe ändern, dazu ein eigenes Fadenkreuz.
 - **Sicht und Welt:** Zoom, FreeLook, Wegpunkte, Lichtanzeige und vieles mehr.
 - **Freunde:** Chat mit Gruppen und Bildern, Pings in der Welt und Spielerkarten.
+- **Vorlagen:** Acht fertige Einstellungen mit Modulen, Tasten und HUD, zum Beispiel für PvP oder Bergbau. Eigene Profile gibst du als Code weiter.
 - **Zwei Stile:** das Kasane-Menü oder einzelne, frei verschiebbare Fenster. Ein Klick auf **Kasane** oben links wechselt.
 
 ![Der Fenster-Stil: einzelne Modulfenster vor dem Torii im Sonnenuntergang](bilder/fenster-stil.jpg)
@@ -137,7 +138,7 @@ Unter Windows gibt es **Angemeldet bleiben**: Damit prüft Kasane die Sitzung be
 
 Zeigt das Startfenster eine Fehlernummer, führt **Hilfe im Browser** direkt zur [passenden Lösung](https://julio-de.github.io/Kasane-Releases/anleitung.html#hilfe). Hilft das nicht, klicke auf **Bericht kopieren** und schick den Text mit.
 
-Macht 0.9.25 bei dir Probleme, kannst du jederzeit zu [0.9.20](https://github.com/Julio-de/Kasane-Releases/releases/tag/v0.9.20) zurück. Diese Version ist nur für Windows.
+Macht 0.9.26 bei dir Probleme, kannst du jederzeit zu [0.9.25](https://github.com/Julio-de/Kasane-Releases/releases/tag/v0.9.25) zurück, unter Windows auch zu [0.9.20](https://github.com/Julio-de/Kasane-Releases/releases/tag/v0.9.20).
 
 Beide Dateien sind unsigniert, lass die Schutzfunktionen deines Systems aktiviert. Kasane gehört nicht zu Mojang oder Microsoft.
 
