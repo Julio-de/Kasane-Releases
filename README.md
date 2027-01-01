@@ -1,5 +1,7 @@
 <div align="center">
 
+<b>Deutsch</b> · <a href="README.en.md">English</a> · <a href="ROADMAP.md">Roadmap</a>
+
 <a href="https://github.com/Julio-de/Kasane-Releases/releases/latest">
 <picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="bilder/kasane.jpg">
@@ -7,10 +9,18 @@
 </picture>
 </a>
 
-<h3><a href="https://github.com/Julio-de/Kasane-Releases/releases/latest/download/Kasane.exe">Kasane für Windows herunterladen</a></h3>
+</div>
 
-Minecraft Java 26.3, 26.4 und 26.4.1 · Windows 10 und 11, x64<br>
-<a href="https://julio-de.github.io/Kasane-Releases/"><b>Kasane-Website</b></a> · <a href="https://github.com/Julio-de/Kasane-Releases/releases">Alle Versionen und Betas</a> · <a href="#in-drei-schritten-im-spiel">Installation</a> · <a href="#wenn-etwas-nicht-klappt">Hilfe</a>
+> **Vor dem Spielen**  
+> Ich veröffentliche Kasane hier auf GitHub. Du entscheidest, wo du es einsetzt und welche Funktionen du aktivierst. Manche Server verbieten Automatikfunktionen, Kampfhilfen oder bestimmte Clients. Prüfe vorher die Regeln und nutze Kasane nur dort, wo es erlaubt ist.
+
+<div align="center">
+
+<h3><a href="https://github.com/Julio-de/Kasane-Releases/releases/latest/download/Kasane.exe">Für Windows herunterladen</a> &nbsp;·&nbsp; <a href="https://github.com/Julio-de/Kasane-Releases/releases/latest/download/Kasane-mac.zip">Für den Mac herunterladen</a></h3>
+
+Minecraft Java 26.3, 26.4 und 26.4.1<br>
+Windows 10 und 11, x64 · Mac mit Apple-Chip (ab M1)<br><br>
+<a href="https://julio-de.github.io/Kasane-Releases/"><b>Website</b></a> · <a href="https://julio-de.github.io/Kasane-Releases/anleitung.html"><b>Anleitung</b></a> · <a href="https://github.com/Julio-de/Kasane-Releases/releases">Alle Versionen</a> · <a href="#wenn-etwas-nicht-klappt">Hilfe</a>
 
 </div>
 
@@ -19,6 +29,10 @@ Minecraft Java 26.3, 26.4 und 26.4.1 · Windows 10 und 11, x64<br>
 **重ね**, gesprochen *Kasane*, heißt übereinanderlegen. So nennt man in Japan die Farbschichten eines Kimonos, und Schmiede meinen damit die Stärke einer Klinge.
 
 Genau so legt sich Kasane über dein Minecraft: ein eigenes Menü, ein HUD nach deinem Geschmack, Kleidung mit Flügeln, die sich bewegen, und ein Chat für deine Freunde. Eine einzige Datei, und dein Spiel sieht aus wie deins.
+
+<a href="https://julio-de.github.io/Kasane-Releases/#trailer"><img src="bilder/trailer.jpg" width="100%" alt="Standbild aus dem Trailer: eine Figur in Samurai-Rüstung, umgeben von violetten Flammen"></a>
+
+<div align="center"><a href="https://julio-de.github.io/Kasane-Releases/#trailer"><b>Trailer ansehen</b></a> · 32 Sekunden, mit Ton und schnellen Lichtblitzen</div>
 
 <br>
 
@@ -76,7 +90,7 @@ Die rechte Umschalttaste öffnet es. Such ein Modul, leg es auf eine Taste, fert
 
 ![Das Kasane-Menü mit den Modulspalten](bilder/menue-shader.jpg)
 
-## Dein Spiel, deine Regeln
+## Dein HUD und deine Freunde
 
 ![Blick durch das Torii mit Pixelherz, Koordinaten, Tasten und eigenem Fadenkreuz](bilder/hud.jpg)
 
@@ -89,13 +103,23 @@ Die rechte Umschalttaste öffnet es. Such ein Modul, leg es auf eine Taste, fert
 
 ![Vollmond zwischen den Phönixflügeln, dahinter das Torii bei Nacht](bilder/torii-nacht.jpg)
 
+Module, die selbst handeln, etwa beim Abbauen oder Angreifen, tragen im Menü ein Automatik-Zeichen.
+
 ## In drei Schritten im Spiel
 
-1. [Kasane.exe herunterladen](https://github.com/Julio-de/Kasane-Releases/releases/latest/download/Kasane.exe). Entpacken musst du nichts.
+1. [Kasane.exe herunterladen](https://github.com/Julio-de/Kasane-Releases/releases/latest/download/Kasane.exe). Entpacken musst du nichts. Auf dem Mac nimmst du [Kasane-mac.zip](https://github.com/Julio-de/Kasane-Releases/releases/latest/download/Kasane-mac.zip).
 2. Minecraft 26.3, 26.4 oder 26.4.1 starten und eine Welt betreten.
-3. Kasane.exe öffnen, das Spiel auswählen und auf **Kasane laden** klicken.
+3. Kasane öffnen, das Spiel auswählen und auf **Kasane laden** klicken. Die **rechte Umschalttaste** öffnet das Menü.
 
-**Update:** Minecraft schließen, die neue Kasane.exe herunterladen und die alte ersetzen. Einstellungen und Anmeldung bleiben erhalten.
+Die [Anleitung](https://julio-de.github.io/Kasane-Releases/anleitung.html) zeigt jeden Schritt mit Bildern. Im Spiel bringt dich das Fragezeichen im Menü direkt zur passenden Stelle.
+
+**Erster Start auf dem Mac:** ZIP entpacken und Kasane in den Ordner „Programme“ ziehen. macOS blockiert den ersten Start, weil Apple die App nicht geprüft hat. Wenn du ihr vertraust, gibst du sie unter **Systemeinstellungen → Datenschutz & Sicherheit** frei.
+
+**Launcher:** Der offizielle Launcher, Fabric und die Modrinth App funktionieren. Prism, MultiMC, Quilt und Forge werden erkannt, sind aber noch nicht einzeln bestätigt.
+
+**Sprache:** Der Knopf **EN** oben rechts im Startfenster stellt alles auf Englisch um, auch das Menü im Spiel. Dort findest du die Wahl unter **Mehr → Anzeige**.
+
+**Update:** Minecraft schließen, die neue Datei herunterladen und die alte ersetzen. Deine Einstellungen bleiben erhalten.
 
 <details>
 <summary><b>Konto für Chat und Freunde</b></summary>
@@ -103,7 +127,7 @@ Die rechte Umschalttaste öffnet es. Such ein Modul, leg es auf eine Taste, fert
 
 Registriere dich im Spiel unter **Chat**, gib den Zahlencode aus der Bestätigungsmail ein und wähle einen Profilnamen. Nimm dafür ein eigenes Passwort, das du sonst nirgends benutzt.
 
-Mit **Angemeldet bleiben** prüft Kasane die Sitzung beim nächsten Start automatisch. Dein Passwort wird nicht gespeichert. **Chat → Konto → Abmelden** entfernt die gespeicherte Anmeldung. Für die Anmeldung brauchst du Internet.
+Unter Windows gibt es **Angemeldet bleiben**: Damit prüft Kasane die Sitzung beim nächsten Start automatisch. Dein Passwort wird nicht gespeichert. **Chat → Konto → Abmelden** entfernt die gespeicherte Anmeldung. Auf dem Mac meldest du dich nach jedem Spielstart neu an. Für die Anmeldung brauchst du Internet.
 
 </details>
 
@@ -111,10 +135,12 @@ Mit **Angemeldet bleiben** prüft Kasane die Sitzung beim nächsten Start automa
 
 ## Wenn etwas nicht klappt
 
-Klicke im Startfenster auf **Bericht kopieren** und schick den Text mit.
+Zeigt das Startfenster eine Fehlernummer, führt **Hilfe im Browser** direkt zur [passenden Lösung](https://julio-de.github.io/Kasane-Releases/anleitung.html#hilfe). Hilft das nicht, klicke auf **Bericht kopieren** und schick den Text mit.
 
-Das Programm ist unsigniert, lass die Schutzfunktionen von Windows aktiviert. Verwende Kasane nur in Welten und auf Servern, auf denen der Einsatz erlaubt ist. Kasane gehört nicht zu Mojang oder Microsoft.
+Macht 0.9.25 bei dir Probleme, kannst du jederzeit zu [0.9.20](https://github.com/Julio-de/Kasane-Releases/releases/tag/v0.9.20) zurück. Diese Version ist nur für Windows.
 
-Die Datei liegt bei jeder Version unter **Assets**. Die automatischen „Source code“-Archive enthalten nur diese Seite und ihre Bilder.
+Beide Dateien sind unsigniert, lass die Schutzfunktionen deines Systems aktiviert. Kasane gehört nicht zu Mojang oder Microsoft.
+
+Die Dateien liegen bei jeder Version unter **Assets**. Die automatischen „Source code“-Archive enthalten nur diese Seite und ihre Bilder.
 
 <div align="center"><br>von Julius</div>
