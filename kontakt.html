@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kasane · Kontakt</title>
-<meta name="description" content="Entdecke Kasane für Minecraft Java. Neun japanisch inspirierte Flügeldesigns, dein eigenes HUD und ein Chat für deine Freunde. Kostenlos für Windows.">
-<meta name="theme-color" content="#0c0b17">
+<meta name="description" content="Kasane ist ein kostenloser Client für Minecraft Java unter Windows: Module für Kampf, Bewegung, Automatik und Sicht, japanische Bekleidung und ein Chat mit deinen Freunden.">
+<meta name="theme-color" content="#110e15">
 <meta property="og:title" content="Kasane — Minecraft Java Client">
-<meta property="og:description" content="Japanische Cosmetics, dein eigenes HUD und deine Freunde direkt im Spiel.">
+<meta property="og:description" content="Kampf, Bewegung, Automatik, japanische Bekleidung und Chat mit Freunden.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://julio-de.github.io/Kasane-Releases/assets/img/dusk.webp">
+<meta property="og:image" content="https://julio-de.github.io/Kasane-Releases/assets/img/vorschau.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/fox.png">
-<link rel="preload" href="assets/img/dusk.webp" as="image" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/manrope.woff2">
-<link rel="stylesheet" href="styles.css?v=6">
-<script src="site.js?v=5" defer></script>
+<link rel="stylesheet" href="styles.css?v=7">
+<script src="modules.js?v=1" defer></script>
+<script src="site.js?v=6" defer></script>
 </head>
 <body id="top" data-route="kontakt">
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
@@ -29,6 +29,7 @@
  <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
 
  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+ <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3v18l15-9z"/></symbol>
  <symbol id="i-audio" viewBox="0 0 24 24"><path d="M3 10v4m4.5-9v14M12 3v18m4.5-14v10M21 10v4"/></symbol>
  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
 
@@ -38,7 +39,7 @@
   <a class="brand" href="./" aria-label="Kasane"><span class="mark"><img width="48" height="48" src="assets/img/fox.png" alt=""><img width="72" height="72" class="awake" src="assets/img/awake.webp" alt=""></span>KASANE</a>
   <nav id="nav" aria-label="Navigation">
    <a href="./" data-en="Home">Start</a>
-   <a href="./#features">Features</a>
+   <a href="./#features" data-en="Modules">Module</a>
    <a href="cosmetics.html">Cosmetics</a>
    <a href="downloads.html">Downloads</a>
    <a href="kontakt.html" data-en="Contact">Kontakt</a>
@@ -58,11 +59,10 @@
  <div class="curtain"><div class="dawn"></div><video muted playsinline preload="none" src="assets/motion/draw.mp4"></video>
  <div class="signature"><img src="assets/img/fox.png" alt="">KASANE</div>
  <button id="skip" data-en="Skip intro">Überspringen</button></div></dialog>
-<main style="position:relative">
+<main>
  <section data-page="index" hidden class="hero" id="start" aria-label="Kasane">
-  <div class="scene"></div><div class="petals" aria-hidden="true"></div>
+  <video class="scene" muted loop playsinline preload="none" poster="assets/img/start.jpg" data-src="assets/video/start.mp4" aria-hidden="true" tabindex="-1"></video>
   <div class="wrap intro">
-   <div class="eyebrow"><span class="filigree"></span>Minecraft Java Client</div>
    <h1 aria-label="Kasane">
     <svg viewBox="0 0 609 90" class="word" aria-hidden="true" fill="currentColor">
      <path d="M0 1H21V36H28L63 1H91L45 44 87 89H59L26 54H21V89H0Z"/>
@@ -74,47 +74,70 @@
     </svg>
     <span class="seal" lang="ja" aria-hidden="true">重ね</span>
    </h1>
-   <p data-en="Japanese-inspired cosmetics, a customizable HUD and a place to chat with friends. All in Minecraft.">Japanische Cosmetics, ein frei anpassbares HUD und deine Freunde direkt im Spiel.</p>
-   <div class="actions">
-    <a class="btn primary" href="downloads.html"><svg viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span data-en="Download Kasane">Kasane laden</span></a>
-    <button class="btn glass" data-gallery="0"><svg><use href="#i-gallery"/></svg>Screenshots</button>
+   <div class="lead">
+    <p data-en="A client for Minecraft Java. Modules for combat, movement and automation, Japanese outfits and a chat with your friends.">Ein Client für Minecraft Java. Module für Kampf, Bewegung und Automatik, japanische Bekleidung und ein Chat mit deinen Freunden.</p>
+    <div class="actions">
+     <a class="btn primary" href="downloads.html" data-en="Download Kasane">Kasane laden</a>
+     <a class="btn plain" href="#trailer" id="to-film"><svg><use href="#i-play"/></svg><span data-en="Watch trailer">Trailer ansehen</span></a>
+    </div>
+    <p class="meta"><a href="https://github.com/Julio-de/Kasane-Releases/releases/latest" class="version">v0.9.20</a><span>Windows 10 / 11</span><span data-en="Minecraft 26.3 to 26.4.1">Minecraft 26.3 bis 26.4.1</span></p>
    </div>
-   <div class="meta"><a href="https://github.com/Julio-de/Kasane-Releases/releases/latest"><i></i><span class="version">v0.9.20</span></a><b></b><span>Windows 10 / 11</span><b></b><span>MC 26.3 – 26.4.1</span></div>
   </div>
  </section>
- <section data-page="index" hidden class="wrap section" id="features">
-  <h2 class="ornament"><span class="filigree"></span>Features<span class="filigree"></span></h2>
-  <div class="cards">
-   <button class="card" data-gallery="1">
-    <span class="thumb"><img src="assets/img/menue-shader.webp" alt="" loading="lazy"><span class="zoom"><svg><use href="#i-expand"/></svg></span></span>
-    <strong data-en="Two menu styles">Zwei Menüstile</strong>
-    <span data-en="Open the menu with Right Shift. Switch between columns and windows you can move freely.">Mit der rechten Umschalttaste öffnest du das Menü. Wähle zwischen Spalten und frei beweglichen Fenstern.</span>
-   </button>
-   <button class="card" data-gallery="2">
-    <span class="thumb"><img src="assets/img/hud.webp" alt="" loading="lazy"><span class="zoom"><svg><use href="#i-expand"/></svg></span></span>
-    <strong data-en="A HUD of your own">Dein eigenes HUD</strong>
-    <span data-en="Pick a crosshair, move your coordinates and resize each display to fit your screen.">Wähle dein Fadenkreuz, verschiebe die Koordinaten und passe die Größe jeder Anzeige an.</span>
-   </button>
-   <button class="card" data-gallery="3">
-    <span class="thumb"><img src="assets/img/gruppe.webp" alt="" loading="lazy"><span class="zoom"><svg><use href="#i-expand"/></svg></span></span>
-    <strong data-en="Play together">Mit Freunden spielen</strong>
-    <span data-en="Start a group chat, share pictures and mark your meeting spot with a ping in the world.">Schreib im Gruppenchat, teile Bilder und markiere euren Treffpunkt mit einem Ping in der Welt.</span>
-   </button>
+ <section data-page="index" hidden class="wrap trailer" id="trailer" aria-label="Trailer">
+  <div class="film layered">
+   <video id="film" playsinline preload="none" poster="assets/img/trailer.jpg" aria-label="Kasane Trailer"></video>
+   <button id="play"><svg><use href="#i-play"/></svg><span data-en="Play trailer">Trailer abspielen</span><small>0:32</small></button>
+  </div>
+  <div class="filmnote">
+   <p data-en="Photosensitivity warning: the trailer has fast cuts and bright flashes.">Achtung: Der Trailer enthält schnelle Schnitte und helle Blitze.</p>
+   <p><span data-en="Music:">Musik:</span> <a href="https://budgetpixel.com/background-music/midnight-asphalt-drift-a35ade10">Midnight Asphalt Drift</a>, BudgetPixel AI, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, <span data-en="shortened and mixed with sound effects">gekürzt und mit Geräuschen gemischt</span></p>
   </div>
  </section>
- <section data-page="index" hidden class="wrap teaser">
- <div><div class="eyebrow"><span class="filigree"></span>Cosmetics</div><h2 data-en="Nine ways to fly">Neun Flügeldesigns</h2>
- <a href="cosmetics.html" class="btn glass"><span data-en="Open wardrobe">Zur Garderobe</span><svg><use href="#i-arrow"/></svg></a></div>
-</section>
+ <section data-page="index" hidden class="wrap section modules" id="features">
+  <div class="head"><h2 data-en="Modules">Module</h2>
+  <p data-en="Every module can be switched on by itself, put on a key and adjusted. Pick one from the list to see what it does.">Jedes Modul lässt sich einzeln einschalten, auf eine Taste legen und einstellen. Wähle eins aus der Liste, um zu sehen, was es macht.</p></div>
+  <div class="stage">
+   <div class="kinds" role="tablist" aria-orientation="vertical" aria-label="Module" id="kinds"></div>
+   <div class="clip layered"><video id="clip" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+  </div>
+  <div id="modulepanel" role="tabpanel">
+   <p class="what" aria-live="polite"><strong id="modname"></strong><span id="modtext"></span></p>
+   <div class="names" id="names"></div>
+  </div>
+  <p class="rule" data-en="Many servers ban combat assistance, automation or modified clients. Use Kasane only where it is allowed.">Viele Server verbieten Kampfhilfen, Automatik oder veränderte Clients. Nutze Kasane nur dort, wo es erlaubt ist.</p>
+ </section>
+ <section data-page="index" hidden class="wrap section" id="menu">
+  <div class="head"><h2 data-en="One menu, two views">Ein Menü, zwei Ansichten</h2>
+  <p data-en="Right Shift opens the menu. Everything in one window, or each category as a window you can move freely. Drag the blade to compare.">Die rechte Umschalttaste öffnet das Menü. Alles in einem Fenster oder jede Kategorie als eigenes, das du frei verschiebst. Zieh an der Klinge, um zu vergleichen.</p></div>
+  <div class="compare" id="compare">
+   <img src="assets/img/menue-fenster.jpg" width="1920" height="1080" loading="lazy" alt="Menü mit einzelnen Fenstern">
+   <img class="over" src="assets/img/menue-spalten.jpg" width="1920" height="1080" loading="lazy" alt="Menü mit Spalten">
+   <i class="blade" aria-hidden="true"></i>
+   <input type="range" min="0" max="100" value="52" id="slice" aria-label="Ansichten vergleichen" data-label="Compare views">
+  </div>
+  <div class="sides"><span data-en="Columns">Spalten</span><span data-en="Windows">Fenster</span></div>
+ </section>
+ <section data-page="index" hidden class="wrap section pair">
+   <button class="shot wide" data-gallery="3"><img src="assets/img/gruppe-nacht.jpg" alt="" loading="lazy">
+    <strong data-en="Chat and pings with friends">Chat und Pings mit Freunden</strong>
+    <span data-en="Start a group chat, share pictures and mark a spot in the world with a ping. Friends see your outfit, even on other servers.">Schreib im Gruppenchat, teile Bilder und markiere Stellen in der Welt mit einem Ping. Freunde sehen deine Bekleidung, auch auf fremden Servern.</span></button>
+   <button class="shot" data-gallery="2"><img src="assets/img/hud-anzeigen.jpg" alt="" loading="lazy">
+    <strong data-en="A HUD you arrange yourself">Ein HUD, das du selbst ordnest</strong>
+    <span data-en="Move each display, change its size and colors and choose your crosshair.">Verschiebe jede Anzeige, ändere Größe und Farben und wähle dein Fadenkreuz.</span></button>
+ </section>
+ <section data-page="index" hidden class="section fans">
+  <div class="wrap head"><h2 data-en="Nine pairs of wings">Neun Flügelpaare</h2><a class="textlink" href="cosmetics.html"><span data-en="Open wardrobe">Zur Garderobe</span><svg><use href="#i-arrow"/></svg></a></div>
+  <div class="strip" id="strip"></div>
+ </section>
 <section data-page="cosmetics" hidden class="wardrobe" id="cosmetics">
   <div class="wrap split">
    <div class="copy">
-    <div class="eyebrow"><span class="filigree"></span>Cosmetics</div>
     <h2 data-en="Pick your wings">Wähle deine Flügel</h2>
-    <p data-en="Try nine designs from the Kasane wardrobe. Other Kasane players can see your outfit in the game.">Entdecke neun Designs aus der Kasane-Garderobe. Andere Kasane-Spieler sehen dein Outfit direkt im Spiel.</p>
+    <p data-en="Try nine designs from the Kasane wardrobe. Kasane friends see your outfit in the game.">Entdecke neun Designs aus der Kasane-Garderobe. Kasane-Freunde sehen dein Outfit direkt im Spiel.</p>
     <div class="wings" role="group" aria-label="Cosmetics"></div>
    </div>
-   <div class="look">
+   <div class="look layered">
     <button id="enlarge" aria-label="Bild vergrößern" data-label="Enlarge image"><img src="assets/img/hoo.webp" loading="lazy" alt="Hōō" id="outfit" width="800" height="800"><span class="zoom"><svg><use href="#i-expand"/></svg></span></button>
     <div class="lookbar">
      <button class="circle prev" data-wing-step="-1" aria-label="Zurück" data-label="Previous"><svg><use href="#i-arrow"/></svg></button>
@@ -126,48 +149,48 @@
  </section>
  <section data-page="cosmetics" hidden class="wrap extra"><button class="btn glass" data-gallery="5" data-en="See the wardrobe in game">Garderobe im Spiel ansehen</button><a class="textlink" href="downloads.html">Downloads <svg><use href="#i-arrow"/></svg></a></section>
 <section data-page="downloads" hidden class="wrap sub">
- <div class="eyebrow"><span class="filigree"></span>Minecraft Java Edition</div>
  <h2>Downloads</h2>
- <div class="platforms">
- <a href="https://github.com/Julio-de/Kasane-Releases/releases/latest/download/Kasane.exe"><svg><use href="#i-win"/></svg><strong>Windows</strong><small>Windows 10 / 11 · x64</small><span data-en="Download Kasane.exe ↓">Kasane.exe laden ↓</span></a>
- <div><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4M7 21h10"/></svg><strong>macOS</strong><small data-en="Internal tests only">Bisher nur intern getestet</small><span data-en="No public download yet">Noch kein öffentlicher Download</span></div>
- <a href="https://github.com/Julio-de/Kasane-Releases/releases"><svg><use href="#i-github"/></svg><strong>GitHub</strong><small data-en="Release notes and checksums">Änderungen und Prüfsummen</small><span data-en="Releases and betas ↗">Versionen und Betas ↗</span></a>
+ <div class="get">
+  <div><h3>Windows</h3><p><span class="version">v0.9.20</span>, <span data-en="for Windows 10 and 11, 64-bit">für Windows 10 und 11, 64 Bit</span></p></div>
+  <a class="btn primary" href="https://github.com/Julio-de/Kasane-Releases/releases/latest/download/Kasane.exe" data-en="Download Kasane.exe">Kasane.exe laden</a>
  </div>
  <p class="notice" data-en="The Windows file is unsigned. Keep Windows security enabled and check your server’s rules before playing.">Die Windows-Datei ist unsigniert. Lass die Windows-Schutzfunktionen aktiviert und prüfe vor dem Spielen die Regeln deines Servers.</p>
- <h3 data-en="Which setups work?">Was läuft womit?</h3>
- <p class="notice"><a href="https://github.com/Julio-de/Kasane-Releases/releases/tag/v0.9.20" data-en="Stable 0.9.20">Stabil 0.9.20</a> · <a href="https://github.com/Julio-de/Kasane-Releases/releases/tag/v0.9.24-beta" data-en="Beta 0.9.24 with English support">Beta 0.9.24 mit Sprachwahl</a></p>
+ <ul class="other">
+  <li><strong data-en="Beta">Beta</strong><span data-en="New features first, with less testing">Neues zuerst, dafür weniger getestet</span><a id="beta" class="textlink" href="https://github.com/Julio-de/Kasane-Releases/releases/tag/v0.9.24-beta">v0.9.24-beta</a></li>
+  <li><strong data-en="All versions">Alle Versionen</strong><span data-en="Release notes and checksums">Änderungen und Prüfsummen</span><a class="textlink" href="https://github.com/Julio-de/Kasane-Releases/releases">GitHub<svg><use href="#i-ext"/></svg></a></li>
+  <li><strong>macOS</strong><span data-en="Internal tests only, no public download yet">Bisher nur intern getestet, noch kein öffentlicher Download</span></li>
+ </ul>
+</section>
+<section data-page="downloads" hidden class="wrap section setup" id="installation">
+  <h2>Installation</h2>
+  <ol class="steps">
+   <li><h3 data-en="Download Kasane">Kasane herunterladen</h3><p data-en="One file, no installer. Your browser may warn about it because it is unsigned.">Eine Datei, kein Installationsprogramm. Dein Browser warnt vielleicht, weil sie unsigniert ist.</p></li>
+   <li><h3 data-en="Enter a world">Welt betreten</h3><p data-en="Start Minecraft Java Edition 26.3, 26.4 or 26.4.1. Enter a world before opening Kasane.">Starte Minecraft Java Edition 26.3, 26.4 oder 26.4.1. Betritt eine Welt, bevor du Kasane öffnest.</p></li>
+   <li><h3 data-en="Load Kasane">Kasane laden</h3><p data-en="Open Kasane.exe, select the game and click “Kasane laden”. Press Right Shift to open the menu.">Öffne Kasane.exe, wähle das Spiel und klicke auf „Kasane laden“. Mit der rechten Umschalttaste öffnest du das Menü.</p></li>
+  </ol>
+</section>
+<section data-page="downloads" hidden class="wrap section sub compat">
+ <h2 data-en="Which setups work?">Was läuft womit?</h2>
  <dl>
  <dt>Minecraft Java</dt><dd data-en="26.3, 26.4 and 26.4.1 are supported. Older versions such as 1.21 are unsupported.">26.3, 26.4 und 26.4.1 werden unterstützt. Ältere Versionen wie 1.21 sind nicht kompatibel.</dd>
- <dt>Vanilla · Fabric</dt><dd data-en="Tested on macOS with build 0.9.20. No confirmed Windows test in the release notes.">Mit Build 0.9.20 auf macOS getestet. Die Versionshinweise bestätigen bislang keinen Windows-Test.</dd>
+ <dt>Vanilla · Fabric</dt><dd data-en="0.9.20 has been tested on Windows. Vanilla and Fabric were also checked individually on macOS.">0.9.20 ist auf Windows getestet. Vanilla und Fabric wurden zusätzlich auf macOS einzeln geprüft.</dd>
  <dt>Prism Launcher · MultiMC</dt><dd data-en="Detected by the launcher. Loading has not been verified for each launcher.">Werden erkannt. Das Laden ist noch nicht für jeden Launcher bestätigt.</dd>
  <dt>Quilt · Forge · NeoForge</dt><dd data-en="Quilt and Forge are detected. Loading is unconfirmed, including NeoForge on 26.4.">Quilt und Forge werden erkannt. Das Laden ist noch offen, ebenso bei NeoForge mit 26.4.</dd>
  <dt>Lunar · Badlion · Feather</dt><dd data-en="Compatibility with these clients is unknown.">Für diese Clients liegen uns keine bestätigten Ergebnisse vor.</dd>
  </dl>
- <a class="textlink" href="kontakt.html" data-en="Share a test result →">Testergebnis melden →</a>
+ <a class="textlink" href="kontakt.html"><span data-en="Share a test result">Testergebnis melden</span><svg><use href="#i-arrow"/></svg></a>
 </section>
-<section data-page="downloads" hidden class="wrap section setup" id="installation">
-  <div class="eyebrow"><span class="filigree"></span>Installation</div>
-  <h2 data-en="Get started in three steps">In drei Schritten ins Spiel</h2>
-  <div class="steps">
-   <article><span>01</span><h3 data-en="Download Kasane">Kasane herunterladen</h3><p data-en="Download Kasane.exe for Windows 10 or 11 (64-bit). Keep Windows security features enabled. The file is unsigned.">Lade Kasane.exe für Windows 10 oder 11 (64 Bit) herunter. Die Datei ist unsigniert. Lass die Windows-Schutzfunktionen aktiviert.</p></article>
-   <article><span>02</span><h3 data-en="Enter a world">Welt betreten</h3><p data-en="Start Minecraft Java Edition 26.3, 26.4 or 26.4.1. Enter a world before opening Kasane.">Starte Minecraft Java Edition 26.3, 26.4 oder 26.4.1. Betritt eine Welt, bevor du Kasane öffnest.</p></article>
-   <article><span>03</span><h3 data-en="Load Kasane">Kasane laden</h3><p data-en="Open Kasane.exe, select the game and click “Kasane laden”. Press Right Shift to open the menu.">Öffne Kasane.exe, wähle das Spiel und klicke auf „Kasane laden“. Mit der rechten Umschalttaste öffnest du das Menü.</p></article>
-  </div>
-  <div class="actions"><a class="btn primary" href="https://github.com/Julio-de/Kasane-Releases/releases/latest/download/Kasane.exe"><svg><use href="#i-win"/></svg><span data-en="Download for Windows">Für Windows laden</span></a>
-   <a class="textlink" href="https://github.com/Julio-de/Kasane-Releases/releases"><span data-en="All releases and betas">Alle Versionen und Betas</span><svg><use href="#i-ext"/></svg></a></div>
- </section>
  <section data-page="index" hidden class="wrap section answers" id="faq">
-  <div><div class="eyebrow"><span class="filigree"></span>FAQ</div><h2 data-en="Common questions">Häufige Fragen</h2></div>
+  <div><h2 data-en="Common questions">Häufige Fragen</h2></div>
   <div>
    <details><summary data-en="Is Kasane free?">Ist Kasane kostenlos?</summary><p data-en="Yes. You can download Kasane for free. You need your own copy of Minecraft Java Edition to play.">Ja, du kannst Kasane kostenlos herunterladen. Zum Spielen brauchst du eine eigene Minecraft Java Edition.</p></details>
    <details><summary data-en="Can I use Kasane on any server?">Darf ich Kasane auf jedem Server nutzen?</summary><p data-en="Server rules vary. Some servers ban automation, combat assistance or modified clients. Check the rules first and use Kasane only where it is allowed.">Das hängt von den Serverregeln ab. Manche Server verbieten Automatikfunktionen, Kampfhilfen oder bestimmte Clients. Prüfe vorher die Regeln und nutze Kasane nur dort, wo es erlaubt ist.</p></details>
    <details><summary data-en="How do I update Kasane?">Wie aktualisiere ich Kasane?</summary><p data-en="Close Minecraft, download the latest stable build and replace your old Kasane.exe. Your settings and sign-in carry over.">Schließe Minecraft, lade die aktuelle stabile Version herunter und ersetze die alte Kasane.exe. Einstellungen und Anmeldung bleiben erhalten.</p></details>
-   <details><summary data-en="How do I use chat and friends?">Wie funktionieren Chat und Freunde?</summary><p data-en="Open Chat in the game, register, enter the confirmation code from your email and choose a profile name. Use a unique password. English is available from beta 0.9.24.">Registriere dich im Spiel unter „Chat“, gib den Bestätigungscode aus der E-Mail ein und wähle einen Profilnamen. Verwende ein eigenes Passwort.</p></details>
-   <details><summary data-en="Is the shader included?">Ist der Shader enthalten?</summary><p><span data-en="The screenshots use a separate shader called">Die Spielbilder verwenden den separat erhältlichen Shader</span> <a href="https://modrinth.com/shader/complementary-reimagined">Complementary Reimagined</a>. <span data-en="The cover illustration is AI-generated.">Das Titelbild ist eine KI-generierte Illustration.</span></p></details>
+   <details><summary data-en="How do I use chat and friends?">Wie funktionieren Chat und Freunde?</summary><p data-en="Open Chat in the game, register, enter the confirmation code from your email and choose a profile name. Use a unique password. English is available from beta 0.9.24.">Registriere dich im Spiel unter „Chat“, gib den Bestätigungscode aus der E-Mail ein und wähle einen Profilnamen. Verwende ein eigenes Passwort. Auf Englisch gibt es Kasane ab der Beta 0.9.24.</p></details>
+   <details><summary data-en="Is the shader included?">Ist der Shader enthalten?</summary><p><span data-en="The screenshots use a separate shader called">Die Spielbilder verwenden den separat erhältlichen Shader</span> <a href="https://modrinth.com/shader/complementary-reimagined">Complementary Reimagined</a>. <span data-en="The trailer also contains animated film scenes.">Der Trailer enthält zusätzlich animierte Filmszenen.</span></p></details>
   </div>
  </section>
 <section data-page="kontakt" class="wrap sub contact">
- <div class="eyebrow"><span class="filigree"></span>Kasane · <span data-en="Contact">Kontakt</span></div>
  <h2 data-en="Work with Jules">Mit Jules zusammenarbeiten</h2>
  <p data-en="Want to contribute a design, test a launcher or help develop Kasane? Tell Jules what you’d like to work on. Feel free to include an example.">Du möchtest ein Design beisteuern, einen Launcher testen oder Kasane mitentwickeln? Schreib Jules kurz, woran du arbeiten möchtest. Ein Beispiel kannst du gern mitschicken.</p>
  <a class="btn primary" href="mailto:julius@fslj.de?subject=Kasane">julius@fslj.de <svg><use href="#i-ext"/></svg></a>
@@ -183,12 +206,12 @@
     <input id="volume" type="range" min="0" max="100" step="1" value="18" aria-label="Musiklautstärke" data-label="Music volume">
     <output for="volume" id="volume-value">18%</output>
    </div>
-   <a href="#features" class="more" aria-label="Features"><svg><use href="#i-down"/></svg></a>
   </div>
 </main>
 <footer><div class="wrap">
  <div class="end"><a href="./" class="brand"><img width="42" height="42" src="assets/img/fox.png" alt="">KASANE</a><a href="kontakt.html" data-en="Contact">Kontakt</a><a href="https://github.com/Julio-de/Kasane-Releases">GitHub</a><a href="https://github.com/Julio-de/Kasane-Releases/releases">Releases</a><a href="#top" class="up" aria-label="Nach oben" data-label="Back to top"><svg><use href="#i-arrow"/></svg></a></div>
  <p data-en="An independent project by Julius. Not affiliated with Mojang or Microsoft.">Ein unabhängiges Projekt von Julius. Kasane gehört nicht zu Mojang oder Microsoft.</p>
+ <p data-en="重ね, kasane: layered on top of one another.">重ね, kasane: übereinandergelegt.</p>
 </div></footer>
 <dialog id="gallery" aria-label="Screenshots">
  <div class="viewer">
