@@ -13,9 +13,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/fox.png">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/manrope.woff2">
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=8">
 <script src="modules.js?v=1" defer></script>
-<script src="site.js?v=7" defer></script>
+<script src="site.js?v=8" defer></script>
 </head>
 <body id="top" data-route="cosmetics">
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
@@ -42,6 +42,7 @@
    <a href="./#features" data-en="Modules">Module</a>
    <a href="cosmetics.html">Cosmetics</a>
    <a href="downloads.html">Downloads</a>
+   <a href="anleitung.html" data-en="Guide">Anleitung</a>
    <a href="kontakt.html" data-en="Contact">Kontakt</a>
    <a href="./#faq">FAQ</a>
   </nav>
@@ -172,17 +173,158 @@
    <li><h3 data-en="Load Kasane">Kasane laden</h3><p data-en="Open Kasane, select the game and click “Kasane laden”. Press Right Shift to open the menu.">Öffne Kasane, wähle das Spiel und klicke auf „Kasane laden“. Mit der rechten Umschalttaste öffnest du das Menü.</p></li>
   </ol>
   <div class="macnote"><h3 data-en="First start on a Mac">Erster Start auf dem Mac</h3><p data-en="Unzip the download and move Kasane to your Applications folder. macOS blocks the first launch because Apple has not checked the app. If you trust it, allow it under System Settings → Privacy &amp; Security. You sign in to the chat again each time you start the game.">Entpacke den Download und zieh Kasane in den Ordner „Programme“. Beim ersten Öffnen blockiert macOS die App, weil Apple sie nicht geprüft hat. Wenn du ihr vertraust, gibst du sie unter Systemeinstellungen → Datenschutz &amp; Sicherheit frei. Im Chat meldest du dich nach jedem Spielstart neu an.</p></div>
+  <a class="textlink more-guide" href="anleitung.html"><span data-en="Open the full guide">Zur ganzen Anleitung</span><svg><use href="#i-arrow"/></svg></a>
 </section>
 <section data-page="downloads" hidden class="wrap section sub compat">
  <h2 data-en="Which setups work?">Was läuft womit?</h2>
  <dl>
  <dt>Minecraft Java</dt><dd data-en="26.3, 26.4 and 26.4.1 are supported. Older versions such as 1.21 are unsupported.">26.3, 26.4 und 26.4.1 werden unterstützt. Ältere Versionen wie 1.21 sind nicht kompatibel.</dd>
  <dt>Vanilla · Fabric</dt><dd data-en="0.9.20 has been tested on Windows. Vanilla and Fabric were also checked individually on macOS.">0.9.20 ist auf Windows getestet. Vanilla und Fabric wurden zusätzlich auf macOS einzeln geprüft.</dd>
+ <dt>Modrinth App</dt><dd data-en="Works, confirmed in play.">Funktioniert, im Spiel bestätigt.</dd>
  <dt>Prism Launcher · MultiMC</dt><dd data-en="Detected by the launcher. Loading has not been verified for each launcher.">Werden erkannt. Das Laden ist noch nicht für jeden Launcher bestätigt.</dd>
  <dt>Quilt · Forge · NeoForge</dt><dd data-en="Quilt and Forge are detected. Loading is unconfirmed, including NeoForge on 26.4.">Quilt und Forge werden erkannt. Das Laden ist noch offen, ebenso bei NeoForge mit 26.4.</dd>
  <dt>Lunar · Badlion · Feather</dt><dd data-en="Compatibility with these clients is unknown.">Für diese Clients liegen uns keine bestätigten Ergebnisse vor.</dd>
  </dl>
  <a class="textlink" href="kontakt.html"><span data-en="Share a test result">Testergebnis melden</span><svg><use href="#i-arrow"/></svg></a>
+</section>
+<section data-page="anleitung" hidden class="wrap sub guide" aria-label="Anleitung" data-label="Guide">
+ <h2 data-en="Guide">Anleitung</h2>
+ <div class="book">
+ <div class="toc" role="navigation" aria-label="Inhalt" data-label="Contents">
+  <a href="#einrichten" data-en="Set up Kasane">Kasane einrichten</a>
+  <a href="#konto" data-en="Create an account">Konto anlegen</a>
+  <a href="#menue" data-en="Menu and keys">Menü und Tasten</a>
+  <a href="#module" data-en="Use modules">Module benutzen</a>
+  <a href="#hud" data-en="Arrange your HUD">HUD ordnen</a>
+  <a href="#bekleidung" data-en="Wear an outfit">Bekleidung anziehen</a>
+  <a href="#freunde" data-en="Add friends">Freunde hinzufügen</a>
+  <a href="#chat" data-en="Chat and pings">Chat und Pings</a>
+  <a href="#wegpunkte" data-en="Waypoints">Wegpunkte</a>
+  <a href="#profile" data-en="Profiles">Profile</a>
+  <a href="#hilfe" data-en="If something goes wrong">Wenn etwas nicht klappt</a>
+ </div>
+ <div class="parts">
+ <section class="part" id="einrichten">
+  <h3 data-en="Set up Kasane">Kasane einrichten</h3>
+  <div class="beside"><div>
+  <ol class="do">
+   <li><strong data-en="Start Minecraft.">Minecraft starten.</strong> <span data-en="Java Edition 26.3, 26.4 or 26.4.1. Wait for the main menu, or enter a world right away.">Java Edition 26.3, 26.4 oder 26.4.1. Warte, bis das Hauptmenü zu sehen ist, oder betritt gleich eine Welt.</span></li>
+   <li><strong data-en="Download and open Kasane.">Kasane herunterladen und öffnen.</strong> <span data-en="On Windows it is a single file, Kasane.exe. For Mac, see below.">Unter Windows ist es eine einzige Datei, Kasane.exe. Für den Mac siehe unten.</span></li>
+   <li><strong data-en="Select your game.">Spiel auswählen.</strong> <span data-en="Kasane lists every running Minecraft with its version. Then click “Load Kasane”.">Kasane zeigt jedes laufende Minecraft mit seiner Version. Klicke danach auf „Kasane laden“.</span></li>
+   <li><strong data-en="Press Right Shift.">Rechte Umschalttaste drücken.</strong> <span data-en="It opens the menu in the game. Press it again to close it.">Im Spiel öffnet sie das Menü, noch einmal gedrückt schließt sie es.</span></li>
+  </ol>
+  <a class="textlink" href="downloads.html"><span data-en="Go to downloads">Zu den Downloads</span><svg><use href="#i-arrow"/></svg></a>
+  </div>
+  <button class="pic" data-pic="start"><img src="assets/guide/start-de.jpg" data-src="assets/guide/start-" width="1100" height="890" loading="lazy" alt="Startfenster mit der Spielauswahl" data-alt="Kasane window with the game list"></button>
+  </div>
+  <p data-en="Kasane stays loaded until you close Minecraft. Load it once each time you restart the game. To update, just replace the old file. Your settings stay.">Kasane läuft, bis du Minecraft schließt. Nach jedem Neustart des Spiels lädst du es einmal neu. Für ein Update ersetzt du nur die alte Datei, deine Einstellungen bleiben.</p>
+  <h4 data-en="First start on a Mac">Erster Start auf dem Mac</h4>
+  <p data-en="You need a Mac with Apple silicon, M1 or later. Unzip Kasane-mac.zip and move Kasane to your Applications folder. macOS blocks the first launch because Apple has not checked the app. If you trust it, open System Settings → Privacy &amp; Security afterwards and allow Kasane there.">Du brauchst einen Mac mit Apple-Chip, also M1 oder neuer. Entpacke Kasane-mac.zip und zieh Kasane in den Ordner „Programme“. Beim ersten Öffnen blockiert macOS die App, weil Apple sie nicht geprüft hat. Wenn du ihr vertraust, öffne danach Systemeinstellungen → Datenschutz &amp; Sicherheit und erlaube Kasane dort.</p>
+  <h4 data-en="Warning on Windows">Warnung unter Windows</h4>
+  <p data-en="Kasane is unsigned, so your browser or Windows may warn you. Only download it from this website or GitHub and leave your antivirus on. GitHub lists the checksum for every version.">Kasane ist nicht signiert, deshalb können dein Browser oder Windows warnen. Lade die Datei nur über diese Website oder GitHub und lass deinen Virenschutz an. Die Prüfsumme steht auf GitHub bei jeder Version.</p>
+ </section>
+ <section class="part" id="konto">
+  <h3 data-en="Create an account">Konto anlegen</h3>
+  <p data-en="When you open the menu for the first time, it asks for a Kasane account. Modules stay off until you sign in.">Beim ersten Öffnen fragt das Menü nach einem Kasane-Konto. Ohne Anmeldung bleiben die Module aus.</p>
+  <ol class="do">
+   <li><strong data-en="Enter your email and a password.">E-Mail und Passwort eintragen.</strong> <span data-en="The password needs at least 8 characters. Use one you do not use anywhere else.">Das Passwort braucht mindestens 8 Zeichen. Nimm eins, das du sonst nirgends benutzt.</span></li>
+   <li><strong data-en="Click “Register”.">Auf „Registrieren“ klicken.</strong> <span data-en="You get an email with a code. Check your spam folder too.">Du bekommst eine E-Mail mit einem Code. Sieh auch im Spam-Ordner nach.</span></li>
+   <li><strong data-en="Enter the code.">Code eingeben.</strong> <span data-en="If you closed the menu in between, “Enter code” takes you back.">Hast du das Menü zwischendurch geschlossen, kommst du über „Code eingeben“ wieder hin.</span></li>
+   <li><strong data-en="Choose your name.">Namen wählen.</strong> <span data-en="3 to 24 characters from a–z, 0–9 and underscore. Friends find you by this name.">3 bis 24 Zeichen aus a–z, 0–9 und Unterstrich. Unter diesem Namen finden dich Freunde.</span></li>
+  </ol>
+  <button class="pic" data-pic="konto"><img src="assets/guide/konto-de.jpg" data-src="assets/guide/konto-" width="1600" height="910" loading="lazy" alt="Anmeldeseite im Spiel" data-alt="Sign-in page in the game"></button>
+  <p data-en="After that, “Sign in” is enough and you no longer need a code. On Windows, “Stay signed in” remembers you. On a Mac you sign in again each time you start the game. “Forgot password” sends you a code to set a new one.">Danach reicht „Anmelden“, ein Code ist nicht mehr nötig. Unter Windows merkt sich „Angemeldet bleiben“ die Anmeldung, auf dem Mac meldest du dich nach jedem Spielstart neu an. Mit „Passwort vergessen“ bekommst du einen Code für ein neues Passwort.</p>
+ </section>
+ <section class="part" id="menue">
+  <h3 data-en="Menu and keys">Menü und Tasten</h3>
+  <dl class="keys"><dt><span data-en="Right Shift">Rechte Umschalttaste</span></dt><dd data-en="Open and close the menu">Menü öffnen und schließen</dd><dt><span data-en="Delete">Entf</span></dt><dd data-en="Turn all modules off. Press it twice quickly to remove Kasane from the game. On MacBooks this is fn + Backspace.">Alle Module ausschalten. Zweimal schnell gedrückt entfernt Kasane aus dem Spiel. Auf MacBooks ist das fn + Rückschritt.</dd><dt><span data-en="Middle mouse button">Mittlere Maustaste</span></dt><dd data-en="Open the card of the player you are looking at">Karte des Spielers öffnen, den du ansiehst</dd></dl>
+  <button class="pic" data-pic="menue"><img src="assets/guide/menue-de.jpg" data-src="assets/guide/menue-" width="1600" height="498" loading="lazy" alt="Menü hinter dem Fuchs: Akzentfarbe, Fenster-Stil und Anleitung" data-alt="Menu behind the fox: accent color, window style and guide"></button>
+  <p data-en="Click the fox at the top left to change the accent color or switch between Kasane style and window style. The question mark opens this guide at the matching section.">Ein Klick auf den Fuchs oben links ändert die Akzentfarbe und wechselt zwischen Kasane- und Fenster-Stil. Das Fragezeichen öffnet diese Anleitung an der passenden Stelle.</p>
+  <p data-en="Language, menu size, flames and sounds are under More → Display. The “Standard | All” switch at the top right hides or shows modules that give you an advantage.">Sprache, Menügröße, Flammen und Töne findest du unter Mehr → Anzeige. Der Schalter „Normal | Alles“ oben rechts blendet Module mit Spielvorteil aus oder ein.</p>
+ </section>
+ <section class="part" id="module">
+  <h3 data-en="Use modules">Module benutzen</h3>
+  <ul class="do">
+   <li><strong data-en="Turn on:">Einschalten:</strong> <span data-en="Click the switch to the left of the name.">Klicke auf den Schalter links neben dem Namen.</span></li>
+   <li><strong data-en="Adjust:">Einstellen:</strong> <span data-en="Click the name to open its settings on the right. “Reset values” restores the defaults.">Klicke auf den Namen, rechts öffnen sich die Einstellungen. „Werte zurücksetzen“ stellt den Anfang wieder her.</span></li>
+   <li><strong data-en="Set a key:">Auf eine Taste legen:</strong> <span data-en="Click “Set key” in the settings and press the key. With “Only while held”, the module runs only while you hold it.">Klicke in den Einstellungen auf „Belegen“ und drück die Taste. Mit „Nur beim Halten“ läuft das Modul nur, solange du sie drückst.</span></li>
+   <li><strong data-en="Bookmark:">Merken:</strong> <span data-en="Right-click a module to add it to Quick access.">Ein Rechtsklick legt das Modul in den Schnellzugriff.</span></li>
+  </ul>
+  <button class="pic" data-pic="module"><img src="assets/guide/module-de.jpg" data-src="assets/guide/module-" width="1600" height="793" loading="lazy" alt="Modulspalten mit den Einstellungen von Zoom" data-alt="Module columns with the settings for Zoom"></button>
+  <p data-en="Search finds both German and English names. The small symbol after a name means the module acts on its own, for example by mining or attacking. Many servers ban this, so check the rules first.">Die Suche findet deutsche und englische Namen. Das kleine Zeichen hinter einem Namen bedeutet, dass ein Modul selbst handelt, zum Beispiel abbaut oder angreift. Viele Server verbieten das, prüfe vorher die Regeln.</p>
+ </section>
+ <section class="part" id="hud">
+  <h3 data-en="Arrange your HUD">HUD ordnen</h3>
+  <p data-en="Open “HUD” at the top of the menu. Drag a display into place and scroll to resize it. Click it to change the style, font and colors of that display only. “Displays” adds more, “Done” closes the view.">Öffne oben im Menü „HUD“. Zieh eine Anzeige an ihren Platz, mit dem Mausrad änderst du die Größe. Ein Klick öffnet Stil, Schrift und Farben nur für diese Anzeige. Mit „Anzeigen“ holst du weitere dazu, „Fertig“ schließt die Ansicht.</p>
+  <button class="pic" data-pic="hud"><img src="assets/guide/hud-de.jpg" data-src="assets/guide/hud-" width="1600" height="900" loading="lazy" alt="HUD-Ansicht mit den Stilen für die Koordinaten" data-alt="HUD view with styles for the coordinates"></button>
+  <p data-en="To change your crosshair, open the “Crosshair” module under View.">Das Fadenkreuz stellst du beim Modul „Fadenkreuz“ unter Sicht ein.</p>
+ </section>
+ <section class="part" id="bekleidung">
+  <h3 data-en="Wear an outfit">Bekleidung anziehen</h3>
+  <p data-en="Hover over a piece to try it on. Click to wear it. “Dye” changes its colors and “Take off” removes it.">Fahr mit der Maus über ein Teil, um es anzuprobieren. Ein Klick zieht es an. „Färben“ ändert die Farben, „Ablegen“ zieht es wieder aus.</p>
+  <button class="pic" data-pic="bekleidung"><img src="assets/guide/bekleidung-de.jpg" data-src="assets/guide/bekleidung-" width="1600" height="793" loading="lazy" alt="Bekleidung mit Vorschau der Figur" data-alt="Wardrobe with a preview of your character"></button>
+  <p data-en="“Save outfit” keeps the whole look. You find it again under More → Outfits. Kasane friends see your outfit on every server, other players do not.">„Outfit speichern“ merkt sich alles zusammen, du findest es unter Mehr → Outfits wieder. Kasane-Freunde sehen deine Bekleidung auf jedem Server, andere Spieler nicht.</p>
+ </section>
+ <section class="part" id="freunde">
+  <h3 data-en="Add friends">Freunde hinzufügen</h3>
+  <p data-en="Kasane has two kinds of friends. You get the most out of it if you use both.">Kasane kennt zwei Arten von Freunden. Am meisten hast du davon, wenn du beides machst.</p>
+  <ul class="do">
+   <li><strong data-en="Kasane friend:">Kasane-Freund:</strong> <span data-en="Open Chat → Friends, enter their Kasane name and click “Add friend”. Once they accept, you can chat, share pings and see each other’s outfits.">Öffne Chat → Freunde, gib den Kasane-Namen ein und klicke auf „Anfragen“. Nimmt die Person an, könnt ihr schreiben, Pings teilen und euer Outfit sehen.</span></li>
+   <li><strong data-en="Minecraft friend:">Minecraft-Freund:</strong> <span data-en="Look at the player in the game, press the middle mouse button and turn on “Remember as friend”. Their name then gets its own color for you.">Sieh den Spieler im Spiel an, drück die mittlere Maustaste und schalte „Als Freund merken“ ein. Sein Name bekommt dann bei dir eine eigene Farbe.</span></li>
+  </ul>
+ </section>
+ <section class="part" id="chat">
+  <h3 data-en="Chat and pings">Chat und Pings</h3>
+  <p data-en="Use “+ Group” to bring several friends together. The three symbols next to the text field share a waypoint, a picture or your outfit. The three dots on a message let you report it or block the player.">Mit „+ Gruppe“ holst du mehrere Freunde zusammen. Die drei Zeichen neben dem Textfeld teilen einen Wegpunkt, ein Bild oder dein Outfit. Über die drei Punkte an einer Nachricht kannst du sie melden oder den Spieler blockieren.</p>
+  <button class="pic" data-pic="chat"><img src="assets/guide/chat-de.jpg" data-src="assets/guide/chat-" width="1600" height="793" loading="lazy" alt="Gruppenchat im Menü" data-alt="Group chat in the menu"></button>
+  <p data-en="For pings, set a key for the “Friend ping” module. Look at a spot and press it, and your Kasane friends see the mark in the world.">Für Pings legst du das Modul „Freunde-Ping“ auf eine Taste. Schau auf eine Stelle und drück sie, dann sehen deine Kasane-Freunde den Punkt in der Welt.</p>
+ </section>
+ <section class="part" id="wegpunkte">
+  <h3 data-en="Waypoints">Wegpunkte</h3>
+  <p data-en="Under More → Waypoints, “New waypoint” saves a place that you can name and color. It is quicker in the game if you set a key for the “Set waypoint” module. Turn on the “Waypoints” module to see them in the world.">Unter Mehr → Wegpunkte legst du mit „Neuer Wegpunkt“ einen Ort an, benennst ihn und gibst ihm eine Farbe. Schneller geht es im Spiel: Leg das Modul „Wegpunkt setzen“ auf eine Taste. Damit du die Punkte in der Welt siehst, muss das Modul „Wegpunkte“ an sein.</p>
+ </section>
+ <section class="part" id="profile">
+  <h3 data-en="Profiles">Profile</h3>
+  <p data-en="A profile remembers modules, keys, colors and your wardrobe. Create one under More → Profiles, for example one for building and one for PvP, and switch with a click. “Open folder” takes you to the files if you want to share them.">Ein Profil merkt sich Module, Tasten, Farben und Bekleidung. Lege unter Mehr → Profile eins an, zum Beispiel eins zum Bauen und eins für PvP, und wechsle mit einem Klick. Über „Ordner öffnen“ kommst du an die Dateien, um sie weiterzugeben.</p>
+ </section>
+ <section class="part" id="hilfe">
+  <h3 data-en="If something goes wrong">Wenn etwas nicht klappt</h3>
+  <ul class="do">
+   <li><strong data-en="No game in the list?">Kein Spiel in der Liste?</strong> <span data-en="Start Minecraft Java Edition first. If it is listed but greyed out, the version is not supported.">Starte zuerst Minecraft Java Edition. Erscheint es ausgegraut, passt die Version nicht.</span></li>
+   <li><strong data-en="Menu does not open?">Menü öffnet sich nicht?</strong> <span data-en="Use the right Shift key, not the left one, and click into the game first.">Nimm die rechte Umschalttaste, nicht die linke, und klicke vorher einmal ins Spiel.</span></li>
+   <li><strong data-en="Modules do nothing?">Module tun nichts?</strong> <span data-en="If the menu says “Paused · not signed in”, sign in. They then run as soon as you are in a world.">Steht „Pause · nicht angemeldet“ im Menü, melde dich an. Danach laufen sie, sobald du in einer Welt bist.</span></li>
+  </ul>
+  <div class="beside"><div>
+  <h4 data-en="Look up an error number">Fehlernummer nachschlagen</h4>
+  <p data-en="If loading fails, Kasane shows a number. “Help in browser” takes you straight to the matching entry.">Klappt das Laden nicht, zeigt Kasane eine Nummer. „Hilfe im Browser“ führt dich direkt zum passenden Eintrag.</p>
+  <p data-en="If none of this helps, click “Copy report” and send me the text.">Hilft nichts davon, klicke auf „Bericht kopieren“ und schick mir den Text.</p>
+  <a class="textlink" href="kontakt.html"><span data-en="Report a problem">Fehler melden</span><svg><use href="#i-arrow"/></svg></a>
+  </div>
+  <button class="pic" data-pic="fehler"><img src="assets/guide/fehler-de.jpg" data-src="assets/guide/fehler-" width="1100" height="890" loading="lazy" alt="Startfenster mit Fehlernummer und Hilfe-Knopf" data-alt="Kasane window with an error number and help button"></button>
+  </div>
+  <div class="faults">
+<details class="fault" id="K01"><summary><span><b>K01</b> <span data-en="Running programs cannot be read">Laufende Programme nicht lesbar</span></span></summary><p data-en="Kasane is not allowed to see which programs are running, so it cannot find Minecraft.">Kasane darf nicht nachsehen, welche Programme laufen, und findet Minecraft deshalb nicht.</p><ol><li data-en="Restart Kasane.">Starte Kasane neu.</li></ol></details>
+<details class="fault" id="K02"><summary><span><b>K02</b> <span data-en="Kasane cannot store its files">Kasane kann seine Dateien nicht ablegen</span></span></summary><p data-en="Before loading, Kasane stores a few files in its data folder. That did not work. Usually the disk is full or an antivirus program blocks it.">Vor dem Laden legt Kasane einige Dateien in seinem Datenordner ab. Das hat nicht geklappt. Meist ist der Speicher voll oder ein Virenschutz blockiert es.</p><ol><li data-en="Check whether there is free disk space and whether your antivirus program reported anything about Kasane.">Sieh nach, ob noch Speicher frei ist und ob dein Virenschutz etwas zu Kasane gemeldet hat.</li></ol></details>
+<details class="fault" id="K04"><summary><span><b>K04</b> <span data-en="No suitable Java found">Kein passendes Java gefunden</span></span></summary><p data-en="Kasane needs Java 25 to connect to the game. The details list which Java versions were checked.">Kasane braucht Java 25, um sich mit dem Spiel zu verbinden. Welche Java-Versionen geprüft wurden, steht in den Details.</p><ol><li data-en="Start Minecraft 26.3 to 26.4.1 once with the normal Minecraft Launcher, it brings the right Java.">Starte Minecraft 26.3 bis 26.4.1 einmal über den normalen Minecraft-Launcher, er lädt das passende Java mit.</li><li data-en="Or install JDK 25 from adoptium.net (the JDK, not the JRE).">Oder installiere das JDK 25 von adoptium.net (das JDK, nicht die JRE).</li></ol></details>
+<details class="fault" id="K05"><summary><span><b>K05</b> <span data-en="Java does not start">Java startet nicht</span></span></summary><p data-en="The Java that was found could not be started. Often the installation is damaged or an antivirus program blocks it.">Das gefundene Java ließ sich nicht starten. Oft ist die Installation beschädigt oder ein Virenschutz blockiert sie.</p><ol><li data-en="Check whether your antivirus program reported anything about Java or Kasane.">Sieh in deinem Virenschutz nach, ob dort etwas zu Java oder Kasane gemeldet wurde.</li></ol></details>
+<details class="fault" id="K06"><summary><span><b>K06</b> <span data-en="Minecraft does not respond">Minecraft antwortet nicht</span></span></summary><p data-en="The game did not react. Usually it is still loading, or it is stuck.">Das Spiel hat nicht reagiert. Meist lädt es gerade noch oder es hängt.</p><ol><li data-en="Wait until Minecraft runs smoothly again, then try once more.">Warte, bis Minecraft wieder flüssig läuft, und versuche es noch einmal.</li><li data-en="Close Minecraft completely, start it again and wait for the main menu.">Schließe Minecraft ganz, starte es neu und warte auf das Hauptmenü.</li></ol></details>
+<details class="fault" id="K07"><summary><span><b>K07</b> <span data-en="Minecraft was closed">Minecraft wurde beendet</span></span></summary><p data-en="The game was no longer running while loading. It was closed or it crashed.">Das Spiel lief beim Laden nicht mehr. Es wurde geschlossen oder ist abgestürzt.</p><ol><li data-en="Start Minecraft again and try once more.">Starte Minecraft neu und versuche es noch einmal.</li><li data-en="If it crashes again, send along the newest file from your game&#x27;s “crash-reports” folder.">Stürzt es dabei wieder ab, schick die neueste Datei aus dem Ordner „crash-reports“ deines Spiels mit.</li></ol></details>
+<details class="fault" id="K08"><summary><span><b>K08</b> <span data-en="Windows or macOS denies access">Windows oder macOS verweigert den Zugriff</span></span></summary><p data-en="Minecraft runs with different rights than Kasane, for example as administrator, or under another user.">Minecraft läuft mit anderen Rechten als Kasane, zum Beispiel als Administrator, oder unter einem anderen Benutzer.</p><ol><li data-en="Close Minecraft and the launcher.">Schließe Minecraft und den Launcher.</li><li data-en="Start both normally and in the same user account, without “Run as administrator”.">Starte beides normal und im selben Benutzerkonto, also ohne „Als Administrator ausführen“.</li></ol></details>
+<details class="fault" id="K09"><summary><span><b>K09</b> <span data-en="The game refuses the connection">Das Spiel lehnt die Verbindung ab</span></span></summary><p data-en="This game&#x27;s Java does not accept connections from outside. Either it is still starting, or the launcher does not allow loading.">Das Java dieses Spiels nimmt keine Verbindung von außen an. Entweder startet es noch, oder der Launcher erlaubt das Laden nicht.</p><ol><li data-en="Wait until you see the main menu, then try once more.">Warte, bis das Hauptmenü zu sehen ist, und versuche es noch einmal.</li><li data-en="If nothing changes, it does not work with this launcher. Start Minecraft 26.3 to 26.4.1 with the normal Minecraft Launcher.">Bleibt es dabei, geht es mit diesem Launcher nicht. Starte Minecraft 26.3 bis 26.4.1 über den normalen Minecraft-Launcher.</li></ol></details>
+<details class="fault" id="K10"><summary><span><b>K10</b> <span data-en="The game did not accept Kasane">Kasane wurde vom Spiel nicht angenommen</span></span></summary><p data-en="The connection works, but the game&#x27;s Java could not start Kasane.">Die Verbindung steht, aber das Java des Spiels konnte Kasane nicht starten.</p><ol><li data-en="Close Minecraft completely, start it again and wait for the main menu.">Schließe Minecraft ganz, starte es neu und warte auf das Hauptmenü.</li></ol></details>
+<details class="fault" id="K11"><summary><span><b>K11</b> <span data-en="No answer from Kasane">Keine Antwort von Kasane</span></span></summary><p data-en="Kasane was handed over but did not report back from the game.">Kasane wurde übergeben, hat sich aus dem Spiel aber nicht gemeldet.</p><ol><li data-en="Press Right Shift in the game. If the menu opens, everything is fine.">Drücke im Spiel die rechte Umschalttaste. Öffnet sich das Menü, ist alles in Ordnung.</li><li data-en="Close Minecraft completely, start it again and wait for the main menu.">Schließe Minecraft ganz, starte es neu und warte auf das Hauptmenü.</li></ol></details>
+<details class="fault" id="K12"><summary><span><b>K12</b> <span data-en="Minecraft is still starting">Minecraft startet noch</span></span></summary><p data-en="The game is not ready for Kasane to be loaded yet.">Das Spiel ist noch nicht so weit, dass Kasane geladen werden kann.</p><ol><li data-en="Wait until you see the main menu, then try once more.">Warte, bis das Hauptmenü zu sehen ist, und versuche es noch einmal.</li></ol></details>
+<details class="fault" id="K13"><summary><span><b>K13</b> <span data-en="kasane.jar is damaged">kasane.jar ist beschädigt</span></span></summary><p data-en="Parts of the file are missing. The download was probably incomplete.">In der Datei fehlen Teile. Der Download war vermutlich unvollständig.</p><ol><li data-en="Download Kasane again and start it once more.">Lade Kasane neu herunter und starte es noch einmal.</li></ol></details>
+<details class="fault" id="K14"><summary><span><b>K14</b> <span data-en="Kasane is already loaded">Kasane ist schon geladen</span></span></summary><p data-en="Kasane is already running in this game, there is nothing left to do.">In diesem Spiel läuft Kasane bereits, du musst nichts mehr tun.</p><ol><li data-en="Press Right Shift in the game to open the menu.">Drücke im Spiel die rechte Umschalttaste, sie öffnet das Menü.</li></ol></details>
+<details class="fault" id="K15"><summary><span><b>K15</b> <span data-en="A different version was already loaded">Eine andere Version war schon geladen</span></span></summary><p data-en="Another Kasane version ran in this game before. The two do not work together.">In diesem Spiel lief vorher eine andere Kasane-Version. Beide zusammen gehen nicht.</p><ol><li data-en="Close Minecraft completely, start it again and wait for the main menu.">Schließe Minecraft ganz, starte es neu und warte auf das Hauptmenü.</li><li data-en="Then load only this version.">Lade danach nur diese Version.</li></ol></details>
+<details class="fault" id="K16"><summary><span><b>K16</b> <span data-en="Wrong Minecraft version">Falsche Minecraft-Version</span></span></summary><p data-en="Kasane does not work with this Minecraft version.">Mit dieser Minecraft-Version läuft Kasane nicht.</p><ol><li data-en="Choose Minecraft 26.3, 26.4 or 26.4.1 in the launcher and restart the game.">Wähle im Launcher Minecraft 26.3, 26.4 oder 26.4.1 aus und starte das Spiel neu.</li></ol></details>
+<details class="fault" id="K17"><summary><span><b>K17</b> <span data-en="Kasane does not fit this game">Kasane passt nicht zu diesem Spiel</span></span></summary><p data-en="Kasane attaches to certain places in the game, and some of them are missing. Usually a mod has changed them.">Kasane hängt sich an bestimmte Stellen im Spiel, und davon fehlen welche. Meist hat eine Mod sie verändert.</p><ol><li data-en="Start Minecraft without mods and try once more.">Starte Minecraft ohne Mods und versuche es noch einmal.</li><li data-en="If that works, switch your mods back on one by one to find the one that interferes.">Klappt es so, schalte deine Mods nacheinander wieder ein. So findest du die störende.</li></ol></details>
+<details class="fault" id="K18"><summary><span><b>K18</b> <span data-en="Kasane could not start">Kasane konnte nicht starten</span></span></summary><p data-en="An error occurred during startup. Kasane removed itself from the game again.">Beim Starten trat ein Fehler auf. Kasane hat sich wieder aus dem Spiel entfernt.</p><ol><li data-en="Close Minecraft completely, start it again and wait for the main menu.">Schließe Minecraft ganz, starte es neu und warte auf das Hauptmenü.</li></ol></details>
+<details class="fault" id="K99"><summary><span><b>K99</b> <span data-en="Unknown error">Unbekannter Fehler</span></span></summary><p data-en="Kasane does not know this error yet. The report contains everything needed to find it.">Diesen Fehler kennt Kasane noch nicht. Der Bericht enthält alles, um ihn zu finden.</p><ol><li data-en="Close Minecraft completely, start it again and wait for the main menu.">Schließe Minecraft ganz, starte es neu und warte auf das Hauptmenü.</li></ol></details>
+</div>
+ </section>
+ </div>
+ </div>
 </section>
  <section data-page="index" hidden class="wrap section answers" id="faq">
   <div><h2 data-en="Common questions">Häufige Fragen</h2></div>

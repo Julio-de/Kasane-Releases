@@ -118,7 +118,7 @@ document.addEventListener('click',e=>{
  if(!e.target.closest('.language'))listLanguages(false);
  if(!e.target.closest('#hamburger'))menu(false);
 });
-const links=all('nav a');
+const links=all('#nav a');
 function updateNavigation(){
  bar.classList.toggle('scrolled',scrollY>25);
  const route=document.body.dataset.route;
@@ -164,6 +164,8 @@ function gallery(items,index){
 all('[data-gallery]').forEach(btn=>btn.onclick=()=>gallery(scenes,+btn.dataset.gallery));
 $('#enlarge').onclick=()=>gallery(wings,wing);
 all('[data-step]').forEach(b=>b.onclick=()=>describe(slide+Number(b.dataset.step)));
+const pics=all('[data-pic]');
+pics.forEach((b,i)=>b.onclick=()=>gallery(pics.map(n=>{const g=n.firstChild;return ['../guide/'+g.getAttribute('src').slice(13),g.alt,g.alt]}),i));
 $('.close').onclick=()=>dialog.close();
 dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
 dialog.addEventListener('close',()=>{if(group===wings)select(slide)});
@@ -265,6 +267,10 @@ function translate(lang){
  document.documentElement.lang=lang;
  document.title=english?'Kasane – Minecraft Java Client for Windows and Mac':'Kasane – Minecraft Java Client für Windows und Mac';
  all('[data-en]').forEach(n=>n.textContent=n.dataset[lang]);
+ all('[data-pic] img').forEach(n=>{
+  n.dataset.de??=n.alt;n.alt=english?n.dataset.alt:n.dataset.de;
+  const src=n.dataset.src+lang+'.jpg';if(n.getAttribute('src')!==src)n.src=src;
+ });
  all('[data-label]').forEach(n=>n.setAttribute('aria-label',english?n.dataset.label:n.dataset.original));
  all('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
  language.querySelector('span').textContent=lang.toUpperCase();
@@ -278,7 +284,7 @@ all('[data-lang]').forEach(b=>b.onclick=()=>{
 });
 function pageTitle(){
  const route=document.body.dataset.route;
- if(route!=='index')document.title='Kasane · '+({downloads:'Downloads',cosmetics:'Cosmetics',kontakt:english?'Contact':'Kontakt'})[route];
+ if(route!=='index')document.title='Kasane · '+({downloads:'Downloads',anleitung:english?'Guide':'Anleitung',cosmetics:'Cosmetics',kontakt:english?'Contact':'Kontakt'})[route];
  all('a[href]').forEach(a=>{
   if(a.origin!==location.origin||a.getAttribute('href').startsWith('#'))return;
   a.search=english?'?lang=en':'';
@@ -346,7 +352,25 @@ if(document.body.dataset.route==='index'&&!location.hash&&!reduced.matches){
   }
  }catch{}
 }
-const routes=['index','downloads','cosmetics','kontakt'];
+// Ziel im Text. Fehlernummern klappen dabei auf
+function aim(){
+ const target=location.hash&&document.getElementById(location.hash.slice(1));
+ if(target&&target.tagName==='DETAILS')target.open=true;
+ return target;
+}
+window.addEventListener('hashchange',aim);
+if(aim())document.fonts.ready.then(()=>aim().scrollIntoView({behavior:'instant'}));
+// Inhalt der Anleitung: markiert den Abschnitt, in dem man gerade liest
+const parts=all('.part'),toc=all('.toc a');
+function readPart(){
+ if(document.body.dataset.route!=='anleitung')return;
+ let now=parts.filter(p=>p.getBoundingClientRect().top<=innerHeight*.35).pop()||parts[0];
+ if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)now=parts.at(-1);
+ toc.forEach(a=>{const on=a.hash==='#'+now.id;if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+}
+window.addEventListener('scroll',readPart,{passive:true});
+readPart();
+const routes=['index','downloads','cosmetics','anleitung','kontakt'];
 function routeTo(){
  const route=location.pathname.split('/').pop().split('.')[0]||'index';
  if(!routes.includes(route))return;
@@ -354,7 +378,7 @@ function routeTo(){
  placeControls();
  all('[data-page]').forEach(el=>el.hidden=el.dataset.page!==route);
  translate(langFromURL());
- const target=location.hash&&document.getElementById(location.hash.slice(1));
+ const target=aim();
  if(target)target.scrollIntoView({behavior:'instant'});
  else window.scrollTo({top:0,behavior:'instant'});
  if(route!=='index')film.pause();

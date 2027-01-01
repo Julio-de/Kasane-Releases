@@ -199,6 +199,35 @@ dl{display:grid;grid-template-columns:1fr 2fr;margin:32px 0}
 dt,dd{padding:18px 0;border-top:1px solid var(--line);margin:0}
 dt{font-weight:750;padding-right:20px}
 .sub dd{max-width:none;padding-right:8%}
+/* Anleitung */
+.more-guide{margin-top:32px}
+.book{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(36px,6vw,96px);margin-top:clamp(28px,4vw,52px);padding-bottom:80px}
+.toc{position:sticky;top:calc(var(--nav) + 24px);align-self:start;display:grid;gap:0}
+.toc a{font-size:15px;font-weight:650;padding:7px 0 7px 14px;box-shadow:inset 1px 0 0 var(--line);color:var(--muted)}
+.toc a:hover{color:var(--type);box-shadow:inset 1px 0 0 var(--muted)}
+.toc a[aria-current]{color:var(--type);box-shadow:inset 3px 0 0 var(--lilac)}
+.parts{min-width:0}
+.part{display:grid;gap:22px;justify-items:start;padding-bottom:clamp(52px,6vw,84px)}
+.part h3{font-size:clamp(26px,2.6vw,38px);line-height:1.12;letter-spacing:-.034em;font-weight:800}
+.part h4{font-size:19px;line-height:1.3;letter-spacing:-.015em;font-weight:750;margin:8px 0 -14px}
+.beside h4{margin:0 0 8px}.beside p+p{margin-top:12px}
+.beside{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px;align-items:start;width:100%}
+.beside .textlink{margin-top:20px}
+.do{padding-left:1.45em;display:grid;gap:14px;max-width:68ch;color:var(--muted)}
+ul.do{padding:0;list-style:none}
+.do strong{color:var(--type);font-weight:750}
+.do li{padding-left:6px}ul.do li{padding:0}
+.do li::marker{color:var(--lilac);font-weight:800}
+.pic{display:block;width:100%;cursor:zoom-in}
+.pic img{width:100%;height:auto}
+.keys{width:100%;grid-template-columns:minmax(150px,1fr) 2.6fr;margin:0;border-bottom:1px solid var(--line)}
+.keys dt,.keys dd{padding-block:13px}
+.faults{width:100%;border-top:1px solid var(--line)}
+.fault summary{font-size:16.5px;padding:14px 0}
+.fault summary>span{display:flex}
+.fault b{flex:0 0 54px;color:var(--lilac);font-variant-numeric:tabular-nums}
+.fault p,.fault ol{padding:0 34px 12px 54px;margin:0}
+.fault ol{padding-left:72px;padding-bottom:22px;max-width:64ch}
 body[data-route=kontakt] main{position:relative;isolation:isolate;overflow:hidden}
 body[data-route=kontakt] main:before{content:'';position:absolute;z-index:-1;top:0;left:22vw;width:106vw;aspect-ratio:1800/942;background:linear-gradient(90deg,var(--base) 12%,#110e1500 46%),linear-gradient(0deg,var(--base),#110e1500 34%),url(assets/img/torii-nacht.webp) center/cover}
 .contact{min-height:88vh;padding-bottom:110px}
@@ -284,6 +313,10 @@ dialog::backdrop{background:#0b090ef2}
  .strip{overflow-x:auto;scroll-snap-type:x proximity;height:300px}
  .strip a,.strip a:is(:hover,:focus-visible){flex:0 0 46%;scroll-snap-align:start}
  .extra{padding-top:20px}
+ .book{grid-template-columns:1fr;gap:38px}
+ .toc{position:static;grid-template-columns:1fr 1fr;gap:0 20px}
+ .toc a,.toc a[aria-current]{padding:11px 0;box-shadow:inset 0 1px 0 var(--line);color:var(--type)}
+ .beside{grid-template-columns:1fr;gap:26px}
  body[data-route=kontakt] main:before{left:-45vw;width:190vw;background:linear-gradient(0deg,var(--base) 4%,#110e1500 60%),url(assets/img/torii-nacht.webp) center/cover}
  .contact{padding-top:82vw}
 }
@@ -294,6 +327,8 @@ dialog::backdrop{background:#0b090ef2}
  .compare{aspect-ratio:4/3;--lean:6%}.compare img{object-position:32% 50%}
  .wings{gap:0 12px}.wings button{gap:8px;font-size:14px}.wings img{width:32px}
  .other li,dl{grid-template-columns:1fr}.other a{justify-self:start}
+ .fault p{padding:0 8px 10px 0}.fault ol{padding:0 8px 20px 20px}
+ .keys{grid-template-columns:1fr}.keys dt{padding-bottom:2px}.keys dd{padding-top:0}
  dd{border:none;padding-top:0}dt{padding-bottom:4px}
  .get{align-items:stretch;flex-direction:column}
  .end{flex-wrap:wrap;gap:12px 20px}.end .brand{width:100%}

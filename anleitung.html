@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kasane · Anleitung</title>
+<meta name="description" content="Kasane ist ein kostenloser Client für Minecraft Java auf Windows und Mac: Module für Kampf, Bewegung, Automatik und Sicht, japanische Bekleidung und ein Chat mit deinen Freunden.">
+<meta name="theme-color" content="#110e15">
+<meta property="og:title" content="Kasane — Minecraft Java Client">
+<meta property="og:description" content="Kampf, Bewegung, Automatik, japanische Bekleidung und Chat mit Freunden.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://julio-de.github.io/Kasane-Releases/assets/img/vorschau.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/fox.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/manrope.woff2">
+<link rel="stylesheet" href="styles.css?v=8">
+<script src="modules.js?v=1" defer></script>
+<script src="site.js?v=8" defer></script>
+</head>
+<body id="top" data-route="anleitung">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
+ <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7A11.55 11.55 0 0 0 8.35 23.2c.58.1.79-.25.79-.56v-2.15c-3.23.7-3.91-1.37-3.91-1.37-.52-1.35-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.03 1.78 2.71 1.27 3.38.98.11-.75.4-1.27.74-1.56-2.58-.29-5.3-1.29-5.3-5.74 0-1.27.46-2.3 1.2-3.12-.12-.29-.52-1.47.12-3.07 0 0 .99-.32 3.18 1.19a11.2 11.2 0 0 1 5.8 0c2.2-1.51 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.07.74.82 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.16c0 .31.21.67.8.56A11.55 11.55 0 0 0 12 .7Z"/></symbol>
+ <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="i-world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></symbol>
+ <symbol id="i-ext" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+ <symbol id="i-win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 4.5 10 3.3V11H1zm10.4-1.4L23 1.5V11H11.4zM1 12.4h9v7.9L1 19zm10.4 0H23v10.1l-11.6-1.9z"/></symbol>
+ <symbol id="i-gallery" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m4 18 5-5 3 3 5-5 4 4"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+
+ <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+ <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3v18l15-9z"/></symbol>
+ <symbol id="i-audio" viewBox="0 0 24 24"><path d="M3 10v4m4.5-9v14M12 3v18m4.5-14v10M21 10v4"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+
+</svg>
+<header id="topbar">
+ <div class="wrap bar">
+  <a class="brand" href="./" aria-label="Kasane"><span class="mark"><img width="48" height="48" src="assets/img/fox.png" alt=""><img width="72" height="72" class="awake" src="assets/img/awake.webp" alt=""></span>KASANE</a>
+  <nav id="nav" aria-label="Navigation">
+   <a href="./" data-en="Home">Start</a>
+   <a href="./#features" data-en="Modules">Module</a>
+   <a href="cosmetics.html">Cosmetics</a>
+   <a href="downloads.html">Downloads</a>
+   <a href="anleitung.html" data-en="Guide">Anleitung</a>
+   <a href="kontakt.html" data-en="Contact">Kontakt</a>
+   <a href="./#faq">FAQ</a>
+  </nav>
+  <div class="tools">
+   <div class="language">
+    <button id="lang" aria-label="Sprache wählen" data-label="Choose language" aria-expanded="false" aria-controls="languages"><svg><use href="#i-world"/></svg><span>DE</span><svg><use href="#i-down"/></svg></button>
+    <div id="languages" hidden><button lang="de" data-lang="de" aria-pressed="true">Deutsch</button><button lang="en" data-lang="en" aria-pressed="false">English</button></div>
+   </div>
+   <a class="repo" href="https://github.com/Julio-de/Kasane-Releases" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github"/></svg><span>GitHub</span><svg><use href="#i-ext"/></svg></a>
+   <button id="hamburger" aria-label="Menü" data-label="Menu" aria-expanded="false" aria-controls="nav"><svg><use href="#i-menu"/></svg></button>
+  </div>
+ </div>
+</header>
+<dialog id="opening" aria-label="Kasane Intro">
+ <div class="curtain"><div class="dawn"></div><video muted playsinline preload="none" src="assets/motion/draw.mp4"></video>
+ <div class="signature"><img src="assets/img/fox.png" alt="">KASANE</div>
+ <button id="skip" data-en="Skip intro">Überspringen</button></div></dialog>
+<main>
+ <section data-page="index" hidden class="hero" id="start" aria-label="Kasane">
+  <video class="scene" muted loop playsinline preload="none" poster="assets/img/start.jpg" data-src="assets/video/start.mp4" aria-hidden="true" tabindex="-1"></video>
+  <div class="wrap intro">
+   <h1 aria-label="Kasane">
+    <svg viewBox="0 0 609 90" class="word" aria-hidden="true" fill="currentColor">
+     <path d="M0 1H21V36H28L63 1H91L45 44 87 89H59L26 54H21V89H0Z"/>
+     <path id="letter-a" fill-rule="evenodd" d="M92 89 134 1H159L201 89H177L169 71H123L115 89ZM131 54H161L146 21Z"/>
+     <path d="M297 1 288 19H234Q226 19 226 27Q226 33 234 34L274 38Q298 40 298 63Q298 89 270 89H204L213 71H268Q276 71 276 63Q276 57 268 56L228 52Q204 50 204 27Q204 1 232 1Z"/>
+     <use href="#letter-a" x="209"/>
+     <path d="M418 89V1H442L492 57V1H513V89H490L439 32V89Z"/>
+     <path d="M530 1H609L601 19H551V36H599V53H551V71H609L601 89H530Z"/>
+    </svg>
+    <span class="seal" lang="ja" aria-hidden="true">重ね</span>
+   </h1>
+   <div class="lead">
+    <p data-en="A client for Minecraft Java. Modules for combat, movement and automation, Japanese outfits and a chat with your friends.">Ein Client für Minecraft Java. Module für Kampf, Bewegung und Automatik, japanische Bekleidung und ein Chat mit deinen Freunden.</p>
+    <div class="actions">
+     <a class="btn primary" href="downloads.html" data-en="Download Kasane">Kasane laden</a>
+     <a class="btn plain" href="#trailer" id="to-film"><svg><use href="#i-play"/></svg><span data-en="Watch trailer">Trailer ansehen</span></a>
+    </div>
+    <p class="meta"><a href="https://github.com/Julio-de/Kasane-Releases/releases/latest" class="version">v0.9.20</a><span>Windows · Mac</span><span data-en="Minecraft 26.3 to 26.4.1">Minecraft 26.3 bis 26.4.1</span></p>
+   </div>
+  </div>
+ </section>
+ <section data-page="index" hidden class="wrap trailer" id="trailer" aria-label="Trailer">
+  <div class="film layered">
+   <video id="film" playsinline preload="none" poster="assets/img/trailer.jpg" aria-label="Kasane Trailer"></video>
+   <button id="play"><svg><use href="#i-play"/></svg><span data-en="Play trailer">Trailer abspielen</span><small>0:32</small></button>
+  </div>
+  <div class="filmnote">
+   <p data-en="Photosensitivity warning: the trailer has fast cuts and bright flashes.">Achtung: Der Trailer enthält schnelle Schnitte und helle Blitze.</p>
+   <p><span data-en="Music:">Musik:</span> <a href="https://budgetpixel.com/background-music/midnight-asphalt-drift-a35ade10">Midnight Asphalt Drift</a>, BudgetPixel AI, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, <span data-en="shortened and mixed with sound effects">gekürzt und mit Geräuschen gemischt</span></p>
+  </div>
+ </section>
+ <section data-page="index" hidden class="wrap section modules" id="features">
+  <div class="head"><h2 data-en="Modules">Module</h2>
+  <p data-en="Every module can be switched on by itself, put on a key and adjusted. Pick one from the list to see what it does.">Jedes Modul lässt sich einzeln einschalten, auf eine Taste legen und einstellen. Wähle eins aus der Liste, um zu sehen, was es macht.</p></div>
+  <div class="stage">
+   <div class="kinds" role="tablist" aria-orientation="vertical" aria-label="Module" id="kinds"></div>
+   <div class="clip layered"><video id="clip" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
+  </div>
+  <div id="modulepanel" role="tabpanel">
+   <p class="what" aria-live="polite"><strong id="modname"></strong><span id="modtext"></span></p>
+   <div class="names" id="names"></div>
+  </div>
+  <p class="rule" data-en="Many servers ban combat assistance, automation or modified clients. Use Kasane only where it is allowed.">Viele Server verbieten Kampfhilfen, Automatik oder veränderte Clients. Nutze Kasane nur dort, wo es erlaubt ist.</p>
+ </section>
+ <section data-page="index" hidden class="wrap section" id="menu">
+  <div class="head"><h2 data-en="One menu, two views">Ein Menü, zwei Ansichten</h2>
+  <p data-en="Right Shift opens the menu. Everything in one window, or each category as a window you can move freely. Drag the blade to compare.">Die rechte Umschalttaste öffnet das Menü. Alles in einem Fenster oder jede Kategorie als eigenes, das du frei verschiebst. Zieh an der Klinge, um zu vergleichen.</p></div>
+  <div class="compare" id="compare">
+   <img src="assets/img/menue-fenster.jpg" width="1920" height="1080" loading="lazy" alt="Menü mit einzelnen Fenstern">
+   <img class="over" src="assets/img/menue-spalten.jpg" width="1920" height="1080" loading="lazy" alt="Menü mit Spalten">
+   <i class="blade" aria-hidden="true"></i>
+   <input type="range" min="0" max="100" value="52" id="slice" aria-label="Ansichten vergleichen" data-label="Compare views">
+  </div>
+  <div class="sides"><span data-en="Columns">Spalten</span><span data-en="Windows">Fenster</span></div>
+ </section>
+ <section data-page="index" hidden class="wrap section pair">
+   <button class="shot wide" data-gallery="3"><img src="assets/img/gruppe-nacht.jpg" alt="" loading="lazy">
+    <strong data-en="Chat and pings with friends">Chat und Pings mit Freunden</strong>
+    <span data-en="Start a group chat, share pictures and mark a spot in the world with a ping. Friends see your outfit, even on other servers.">Schreib im Gruppenchat, teile Bilder und markiere Stellen in der Welt mit einem Ping. Freunde sehen deine Bekleidung, auch auf fremden Servern.</span></button>
+   <button class="shot" data-gallery="2"><img src="assets/img/hud-anzeigen.jpg" alt="" loading="lazy">
+    <strong data-en="A HUD you arrange yourself">Ein HUD, das du selbst ordnest</strong>
+    <span data-en="Move each display, change its size and colors and choose your crosshair.">Verschiebe jede Anzeige, ändere Größe und Farben und wähle dein Fadenkreuz.</span></button>
+ </section>
+ <section data-page="index" hidden class="section fans">
+  <div class="wrap head"><h2 data-en="Nine pairs of wings">Neun Flügelpaare</h2><a class="textlink" href="cosmetics.html"><span data-en="Open wardrobe">Zur Garderobe</span><svg><use href="#i-arrow"/></svg></a></div>
+  <div class="strip" id="strip"></div>
+ </section>
+<section data-page="cosmetics" hidden class="wardrobe" id="cosmetics">
+  <div class="wrap split">
+   <div class="copy">
+    <h2 data-en="Pick your wings">Wähle deine Flügel</h2>
+    <p data-en="Try nine designs from the Kasane wardrobe. Kasane friends see your outfit in the game.">Entdecke neun Designs aus der Kasane-Garderobe. Kasane-Freunde sehen dein Outfit direkt im Spiel.</p>
+    <div class="wings" role="group" aria-label="Cosmetics"></div>
+   </div>
+   <div class="look layered">
+    <button id="enlarge" aria-label="Bild vergrößern" data-label="Enlarge image"><img src="assets/img/hoo.webp" loading="lazy" alt="Hōō" id="outfit" width="800" height="800"><span class="zoom"><svg><use href="#i-expand"/></svg></span></button>
+    <div class="lookbar">
+     <button class="circle prev" data-wing-step="-1" aria-label="Zurück" data-label="Previous"><svg><use href="#i-arrow"/></svg></button>
+     <div aria-live="polite"><strong id="lookname">Hōō</strong><span id="lookdesc">Phönix</span></div>
+     <button class="circle" data-wing-step="1" aria-label="Weiter" data-label="Next"><svg><use href="#i-arrow"/></svg></button>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section data-page="cosmetics" hidden class="wrap extra"><button class="btn glass" data-gallery="5" data-en="See the wardrobe in game">Garderobe im Spiel ansehen</button><a class="textlink" href="downloads.html">Downloads <svg><use href="#i-arrow"/></svg></a></section>
+<section data-page="downloads" hidden class="wrap sub">
+ <h2>Downloads</h2>
+ <div class="get">
+  <div><h3>Windows</h3><p><span class="version">v0.9.20</span>, <span data-en="for Windows 10 and 11, 64-bit">für Windows 10 und 11, 64 Bit</span></p></div>
+  <a class="btn primary" href="https://github.com/Julio-de/Kasane-Releases/releases/latest/download/Kasane.exe" data-en="Download Kasane.exe">Kasane.exe laden</a>
+ </div>
+ <div class="get mac">
+  <div><h3>Mac <small>Beta</small></h3><p><span id="macversion">v0.9.24-beta</span>, <span data-en="for Apple silicon (M1 or later)">für Macs mit Apple-Chip (ab M1)</span></p></div>
+  <a class="btn plain" id="mac" href="https://github.com/Julio-de/Kasane-Releases/releases/download/v0.9.24-beta/Kasane-mac.zip" data-en="Download for Mac">Für den Mac laden</a>
+ </div>
+ <p class="notice" data-en="Both files are unsigned. Keep your system’s security features enabled and check your server’s rules before playing.">Beide Dateien sind unsigniert. Lass die Schutzfunktionen deines Systems aktiviert und prüfe vor dem Spielen die Regeln deines Servers.</p>
+ <ul class="other">
+  <li><strong data-en="Beta">Beta</strong><span data-en="New features first, with less testing">Neues zuerst, dafür weniger getestet</span><a id="beta" class="textlink" href="https://github.com/Julio-de/Kasane-Releases/releases/tag/v0.9.24-beta">v0.9.24-beta</a></li>
+  <li><strong data-en="All versions">Alle Versionen</strong><span data-en="Release notes and checksums">Änderungen und Prüfsummen</span><a class="textlink" href="https://github.com/Julio-de/Kasane-Releases/releases">GitHub<svg><use href="#i-ext"/></svg></a></li>
+ </ul>
+</section>
+<section data-page="downloads" hidden class="wrap section setup" id="installation">
+  <h2>Installation</h2>
+  <ol class="steps">
+   <li><h3 data-en="Download Kasane">Kasane herunterladen</h3><p data-en="One file, no installer. Your browser may warn about it because it is unsigned.">Eine Datei, kein Installationsprogramm. Dein Browser warnt vielleicht, weil sie unsigniert ist.</p></li>
+   <li><h3 data-en="Enter a world">Welt betreten</h3><p data-en="Start Minecraft Java Edition 26.3, 26.4 or 26.4.1. Enter a world before opening Kasane.">Starte Minecraft Java Edition 26.3, 26.4 oder 26.4.1. Betritt eine Welt, bevor du Kasane öffnest.</p></li>
+   <li><h3 data-en="Load Kasane">Kasane laden</h3><p data-en="Open Kasane, select the game and click “Kasane laden”. Press Right Shift to open the menu.">Öffne Kasane, wähle das Spiel und klicke auf „Kasane laden“. Mit der rechten Umschalttaste öffnest du das Menü.</p></li>
+  </ol>
+  <div class="macnote"><h3 data-en="First start on a Mac">Erster Start auf dem Mac</h3><p data-en="Unzip the download and move Kasane to your Applications folder. macOS blocks the first launch because Apple has not checked the app. If you trust it, allow it under System Settings → Privacy &amp; Security. You sign in to the chat again each time you start the game.">Entpacke den Download und zieh Kasane in den Ordner „Programme“. Beim ersten Öffnen blockiert macOS die App, weil Apple sie nicht geprüft hat. Wenn du ihr vertraust, gibst du sie unter Systemeinstellungen → Datenschutz &amp; Sicherheit frei. Im Chat meldest du dich nach jedem Spielstart neu an.</p></div>
+  <a class="textlink more-guide" href="anleitung.html"><span data-en="Open the full guide">Zur ganzen Anleitung</span><svg><use href="#i-arrow"/></svg></a>
+</section>
+<section data-page="downloads" hidden class="wrap section sub compat">
+ <h2 data-en="Which setups work?">Was läuft womit?</h2>
+ <dl>
+ <dt>Minecraft Java</dt><dd data-en="26.3, 26.4 and 26.4.1 are supported. Older versions such as 1.21 are unsupported.">26.3, 26.4 und 26.4.1 werden unterstützt. Ältere Versionen wie 1.21 sind nicht kompatibel.</dd>
+ <dt>Vanilla · Fabric</dt><dd data-en="0.9.20 has been tested on Windows. Vanilla and Fabric were also checked individually on macOS.">0.9.20 ist auf Windows getestet. Vanilla und Fabric wurden zusätzlich auf macOS einzeln geprüft.</dd>
+ <dt>Modrinth App</dt><dd data-en="Works, confirmed in play.">Funktioniert, im Spiel bestätigt.</dd>
+ <dt>Prism Launcher · MultiMC</dt><dd data-en="Detected by the launcher. Loading has not been verified for each launcher.">Werden erkannt. Das Laden ist noch nicht für jeden Launcher bestätigt.</dd>
+ <dt>Quilt · Forge · NeoForge</dt><dd data-en="Quilt and Forge are detected. Loading is unconfirmed, including NeoForge on 26.4.">Quilt und Forge werden erkannt. Das Laden ist noch offen, ebenso bei NeoForge mit 26.4.</dd>
+ <dt>Lunar · Badlion · Feather</dt><dd data-en="Compatibility with these clients is unknown.">Für diese Clients liegen uns keine bestätigten Ergebnisse vor.</dd>
+ </dl>
+ <a class="textlink" href="kontakt.html"><span data-en="Share a test result">Testergebnis melden</span><svg><use href="#i-arrow"/></svg></a>
+</section>
+<section data-page="anleitung" class="wrap sub guide" aria-label="Anleitung" data-label="Guide">
+ <h2 data-en="Guide">Anleitung</h2>
+ <div class="book">
+ <div class="toc" role="navigation" aria-label="Inhalt" data-label="Contents">
+  <a href="#einrichten" data-en="Set up Kasane">Kasane einrichten</a>
+  <a href="#konto" data-en="Create an account">Konto anlegen</a>
+  <a href="#menue" data-en="Menu and keys">Menü und Tasten</a>
+  <a href="#module" data-en="Use modules">Module benutzen</a>
+  <a href="#hud" data-en="Arrange your HUD">HUD ordnen</a>
+  <a href="#bekleidung" data-en="Wear an outfit">Bekleidung anziehen</a>
+  <a href="#freunde" data-en="Add friends">Freunde hinzufügen</a>
+  <a href="#chat" data-en="Chat and pings">Chat und Pings</a>
+  <a href="#wegpunkte" data-en="Waypoints">Wegpunkte</a>
+  <a href="#profile" data-en="Profiles">Profile</a>
+  <a href="#hilfe" data-en="If something goes wrong">Wenn etwas nicht klappt</a>
+ </div>
+ <div class="parts">
+ <section class="part" id="einrichten">
+  <h3 data-en="Set up Kasane">Kasane einrichten</h3>
+  <div class="beside"><div>
+  <ol class="do">
+   <li><strong data-en="Start Minecraft.">Minecraft starten.</strong> <span data-en="Java Edition 26.3, 26.4 or 26.4.1. Wait for the main menu, or enter a world right away.">Java Edition 26.3, 26.4 oder 26.4.1. Warte, bis das Hauptmenü zu sehen ist, oder betritt gleich eine Welt.</span></li>
+   <li><strong data-en="Download and open Kasane.">Kasane herunterladen und öffnen.</strong> <span data-en="On Windows it is a single file, Kasane.exe. For Mac, see below.">Unter Windows ist es eine einzige Datei, Kasane.exe. Für den Mac siehe unten.</span></li>
+   <li><strong data-en="Select your game.">Spiel auswählen.</strong> <span data-en="Kasane lists every running Minecraft with its version. Then click “Load Kasane”.">Kasane zeigt jedes laufende Minecraft mit seiner Version. Klicke danach auf „Kasane laden“.</span></li>
+   <li><strong data-en="Press Right Shift.">Rechte Umschalttaste drücken.</strong> <span data-en="It opens the menu in the game. Press it again to close it.">Im Spiel öffnet sie das Menü, noch einmal gedrückt schließt sie es.</span></li>
+  </ol>
+  <a class="textlink" href="downloads.html"><span data-en="Go to downloads">Zu den Downloads</span><svg><use href="#i-arrow"/></svg></a>
+  </div>
+  <button class="pic" data-pic="start"><img src="assets/guide/start-de.jpg" data-src="assets/guide/start-" width="1100" height="890" loading="lazy" alt="Startfenster mit der Spielauswahl" data-alt="Kasane window with the game list"></button>
+  </div>
+  <p data-en="Kasane stays loaded until you close Minecraft. Load it once each time you restart the game. To update, just replace the old file. Your settings stay.">Kasane läuft, bis du Minecraft schließt. Nach jedem Neustart des Spiels lädst du es einmal neu. Für ein Update ersetzt du nur die alte Datei, deine Einstellungen bleiben.</p>
+  <h4 data-en="First start on a Mac">Erster Start auf dem Mac</h4>
+  <p data-en="You need a Mac with Apple silicon, M1 or later. Unzip Kasane-mac.zip and move Kasane to your Applications folder. macOS blocks the first launch because Apple has not checked the app. If you trust it, open System Settings → Privacy &amp; Security afterwards and allow Kasane there.">Du brauchst einen Mac mit Apple-Chip, also M1 oder neuer. Entpacke Kasane-mac.zip und zieh Kasane in den Ordner „Programme“. Beim ersten Öffnen blockiert macOS die App, weil Apple sie nicht geprüft hat. Wenn du ihr vertraust, öffne danach Systemeinstellungen → Datenschutz &amp; Sicherheit und erlaube Kasane dort.</p>
+  <h4 data-en="Warning on Windows">Warnung unter Windows</h4>
+  <p data-en="Kasane is unsigned, so your browser or Windows may warn you. Only download it from this website or GitHub and leave your antivirus on. GitHub lists the checksum for every version.">Kasane ist nicht signiert, deshalb können dein Browser oder Windows warnen. Lade die Datei nur über diese Website oder GitHub und lass deinen Virenschutz an. Die Prüfsumme steht auf GitHub bei jeder Version.</p>
+ </section>
+ <section class="part" id="konto">
+  <h3 data-en="Create an account">Konto anlegen</h3>
+  <p data-en="When you open the menu for the first time, it asks for a Kasane account. Modules stay off until you sign in.">Beim ersten Öffnen fragt das Menü nach einem Kasane-Konto. Ohne Anmeldung bleiben die Module aus.</p>
+  <ol class="do">
+   <li><strong data-en="Enter your email and a password.">E-Mail und Passwort eintragen.</strong> <span data-en="The password needs at least 8 characters. Use one you do not use anywhere else.">Das Passwort braucht mindestens 8 Zeichen. Nimm eins, das du sonst nirgends benutzt.</span></li>
+   <li><strong data-en="Click “Register”.">Auf „Registrieren“ klicken.</strong> <span data-en="You get an email with a code. Check your spam folder too.">Du bekommst eine E-Mail mit einem Code. Sieh auch im Spam-Ordner nach.</span></li>
+   <li><strong data-en="Enter the code.">Code eingeben.</strong> <span data-en="If you closed the menu in between, “Enter code” takes you back.">Hast du das Menü zwischendurch geschlossen, kommst du über „Code eingeben“ wieder hin.</span></li>
+   <li><strong data-en="Choose your name.">Namen wählen.</strong> <span data-en="3 to 24 characters from a–z, 0–9 and underscore. Friends find you by this name.">3 bis 24 Zeichen aus a–z, 0–9 und Unterstrich. Unter diesem Namen finden dich Freunde.</span></li>
+  </ol>
+  <button class="pic" data-pic="konto"><img src="assets/guide/konto-de.jpg" data-src="assets/guide/konto-" width="1600" height="910" loading="lazy" alt="Anmeldeseite im Spiel" data-alt="Sign-in page in the game"></button>
+  <p data-en="After that, “Sign in” is enough and you no longer need a code. On Windows, “Stay signed in” remembers you. On a Mac you sign in again each time you start the game. “Forgot password” sends you a code to set a new one.">Danach reicht „Anmelden“, ein Code ist nicht mehr nötig. Unter Windows merkt sich „Angemeldet bleiben“ die Anmeldung, auf dem Mac meldest du dich nach jedem Spielstart neu an. Mit „Passwort vergessen“ bekommst du einen Code für ein neues Passwort.</p>
+ </section>
+ <section class="part" id="menue">
+  <h3 data-en="Menu and keys">Menü und Tasten</h3>
+  <dl class="keys"><dt><span data-en="Right Shift">Rechte Umschalttaste</span></dt><dd data-en="Open and close the menu">Menü öffnen und schließen</dd><dt><span data-en="Delete">Entf</span></dt><dd data-en="Turn all modules off. Press it twice quickly to remove Kasane from the game. On MacBooks this is fn + Backspace.">Alle Module ausschalten. Zweimal schnell gedrückt entfernt Kasane aus dem Spiel. Auf MacBooks ist das fn + Rückschritt.</dd><dt><span data-en="Middle mouse button">Mittlere Maustaste</span></dt><dd data-en="Open the card of the player you are looking at">Karte des Spielers öffnen, den du ansiehst</dd></dl>
+  <button class="pic" data-pic="menue"><img src="assets/guide/menue-de.jpg" data-src="assets/guide/menue-" width="1600" height="498" loading="lazy" alt="Menü hinter dem Fuchs: Akzentfarbe, Fenster-Stil und Anleitung" data-alt="Menu behind the fox: accent color, window style and guide"></button>
+  <p data-en="Click the fox at the top left to change the accent color or switch between Kasane style and window style. The question mark opens this guide at the matching section.">Ein Klick auf den Fuchs oben links ändert die Akzentfarbe und wechselt zwischen Kasane- und Fenster-Stil. Das Fragezeichen öffnet diese Anleitung an der passenden Stelle.</p>
+  <p data-en="Language, menu size, flames and sounds are under More → Display. The “Standard | All” switch at the top right hides or shows modules that give you an advantage.">Sprache, Menügröße, Flammen und Töne findest du unter Mehr → Anzeige. Der Schalter „Normal | Alles“ oben rechts blendet Module mit Spielvorteil aus oder ein.</p>
+ </section>
+ <section class="part" id="module">
+  <h3 data-en="Use modules">Module benutzen</h3>
+  <ul class="do">
+   <li><strong data-en="Turn on:">Einschalten:</strong> <span data-en="Click the switch to the left of the name.">Klicke auf den Schalter links neben dem Namen.</span></li>
+   <li><strong data-en="Adjust:">Einstellen:</strong> <span data-en="Click the name to open its settings on the right. “Reset values” restores the defaults.">Klicke auf den Namen, rechts öffnen sich die Einstellungen. „Werte zurücksetzen“ stellt den Anfang wieder her.</span></li>
+   <li><strong data-en="Set a key:">Auf eine Taste legen:</strong> <span data-en="Click “Set key” in the settings and press the key. With “Only while held”, the module runs only while you hold it.">Klicke in den Einstellungen auf „Belegen“ und drück die Taste. Mit „Nur beim Halten“ läuft das Modul nur, solange du sie drückst.</span></li>
+   <li><strong data-en="Bookmark:">Merken:</strong> <span data-en="Right-click a module to add it to Quick access.">Ein Rechtsklick legt das Modul in den Schnellzugriff.</span></li>
+  </ul>
+  <button class="pic" data-pic="module"><img src="assets/guide/module-de.jpg" data-src="assets/guide/module-" width="1600" height="793" loading="lazy" alt="Modulspalten mit den Einstellungen von Zoom" data-alt="Module columns with the settings for Zoom"></button>
+  <p data-en="Search finds both German and English names. The small symbol after a name means the module acts on its own, for example by mining or attacking. Many servers ban this, so check the rules first.">Die Suche findet deutsche und englische Namen. Das kleine Zeichen hinter einem Namen bedeutet, dass ein Modul selbst handelt, zum Beispiel abbaut oder angreift. Viele Server verbieten das, prüfe vorher die Regeln.</p>
+ </section>
+ <section class="part" id="hud">
+  <h3 data-en="Arrange your HUD">HUD ordnen</h3>
+  <p data-en="Open “HUD” at the top of the menu. Drag a display into place and scroll to resize it. Click it to change the style, font and colors of that display only. “Displays” adds more, “Done” closes the view.">Öffne oben im Menü „HUD“. Zieh eine Anzeige an ihren Platz, mit dem Mausrad änderst du die Größe. Ein Klick öffnet Stil, Schrift und Farben nur für diese Anzeige. Mit „Anzeigen“ holst du weitere dazu, „Fertig“ schließt die Ansicht.</p>
+  <button class="pic" data-pic="hud"><img src="assets/guide/hud-de.jpg" data-src="assets/guide/hud-" width="1600" height="900" loading="lazy" alt="HUD-Ansicht mit den Stilen für die Koordinaten" data-alt="HUD view with styles for the coordinates"></button>
+  <p data-en="To change your crosshair, open the “Crosshair” module under View.">Das Fadenkreuz stellst du beim Modul „Fadenkreuz“ unter Sicht ein.</p>
+ </section>
+ <section class="part" id="bekleidung">
+  <h3 data-en="Wear an outfit">Bekleidung anziehen</h3>
+  <p data-en="Hover over a piece to try it on. Click to wear it. “Dye” changes its colors and “Take off” removes it.">Fahr mit der Maus über ein Teil, um es anzuprobieren. Ein Klick zieht es an. „Färben“ ändert die Farben, „Ablegen“ zieht es wieder aus.</p>
+  <button class="pic" data-pic="bekleidung"><img src="assets/guide/bekleidung-de.jpg" data-src="assets/guide/bekleidung-" width="1600" height="793" loading="lazy" alt="Bekleidung mit Vorschau der Figur" data-alt="Wardrobe with a preview of your character"></button>
+  <p data-en="“Save outfit” keeps the whole look. You find it again under More → Outfits. Kasane friends see your outfit on every server, other players do not.">„Outfit speichern“ merkt sich alles zusammen, du findest es unter Mehr → Outfits wieder. Kasane-Freunde sehen deine Bekleidung auf jedem Server, andere Spieler nicht.</p>
+ </section>
+ <section class="part" id="freunde">
+  <h3 data-en="Add friends">Freunde hinzufügen</h3>
+  <p data-en="Kasane has two kinds of friends. You get the most out of it if you use both.">Kasane kennt zwei Arten von Freunden. Am meisten hast du davon, wenn du beides machst.</p>
+  <ul class="do">
+   <li><strong data-en="Kasane friend:">Kasane-Freund:</strong> <span data-en="Open Chat → Friends, enter their Kasane name and click “Add friend”. Once they accept, you can chat, share pings and see each other’s outfits.">Öffne Chat → Freunde, gib den Kasane-Namen ein und klicke auf „Anfragen“. Nimmt die Person an, könnt ihr schreiben, Pings teilen und euer Outfit sehen.</span></li>
+   <li><strong data-en="Minecraft friend:">Minecraft-Freund:</strong> <span data-en="Look at the player in the game, press the middle mouse button and turn on “Remember as friend”. Their name then gets its own color for you.">Sieh den Spieler im Spiel an, drück die mittlere Maustaste und schalte „Als Freund merken“ ein. Sein Name bekommt dann bei dir eine eigene Farbe.</span></li>
+  </ul>
+ </section>
+ <section class="part" id="chat">
+  <h3 data-en="Chat and pings">Chat und Pings</h3>
+  <p data-en="Use “+ Group” to bring several friends together. The three symbols next to the text field share a waypoint, a picture or your outfit. The three dots on a message let you report it or block the player.">Mit „+ Gruppe“ holst du mehrere Freunde zusammen. Die drei Zeichen neben dem Textfeld teilen einen Wegpunkt, ein Bild oder dein Outfit. Über die drei Punkte an einer Nachricht kannst du sie melden oder den Spieler blockieren.</p>
+  <button class="pic" data-pic="chat"><img src="assets/guide/chat-de.jpg" data-src="assets/guide/chat-" width="1600" height="793" loading="lazy" alt="Gruppenchat im Menü" data-alt="Group chat in the menu"></button>
+  <p data-en="For pings, set a key for the “Friend ping” module. Look at a spot and press it, and your Kasane friends see the mark in the world.">Für Pings legst du das Modul „Freunde-Ping“ auf eine Taste. Schau auf eine Stelle und drück sie, dann sehen deine Kasane-Freunde den Punkt in der Welt.</p>
+ </section>
+ <section class="part" id="wegpunkte">
+  <h3 data-en="Waypoints">Wegpunkte</h3>
+  <p data-en="Under More → Waypoints, “New waypoint” saves a place that you can name and color. It is quicker in the game if you set a key for the “Set waypoint” module. Turn on the “Waypoints” module to see them in the world.">Unter Mehr → Wegpunkte legst du mit „Neuer Wegpunkt“ einen Ort an, benennst ihn und gibst ihm eine Farbe. Schneller geht es im Spiel: Leg das Modul „Wegpunkt setzen“ auf eine Taste. Damit du die Punkte in der Welt siehst, muss das Modul „Wegpunkte“ an sein.</p>
+ </section>
+ <section class="part" id="profile">
+  <h3 data-en="Profiles">Profile</h3>
+  <p data-en="A profile remembers modules, keys, colors and your wardrobe. Create one under More → Profiles, for example one for building and one for PvP, and switch with a click. “Open folder” takes you to the files if you want to share them.">Ein Profil merkt sich Module, Tasten, Farben und Bekleidung. Lege unter Mehr → Profile eins an, zum Beispiel eins zum Bauen und eins für PvP, und wechsle mit einem Klick. Über „Ordner öffnen“ kommst du an die Dateien, um sie weiterzugeben.</p>
+ </section>
+ <section class="part" id="hilfe">
+  <h3 data-en="If something goes wrong">Wenn etwas nicht klappt</h3>
+  <ul class="do">
+   <li><strong data-en="No game in the list?">Kein Spiel in der Liste?</strong> <span data-en="Start Minecraft Java Edition first. If it is listed but greyed out, the version is not supported.">Starte zuerst Minecraft Java Edition. Erscheint es ausgegraut, passt die Version nicht.</span></li>
+   <li><strong data-en="Menu does not open?">Menü öffnet sich nicht?</strong> <span data-en="Use the right Shift key, not the left one, and click into the game first.">Nimm die rechte Umschalttaste, nicht die linke, und klicke vorher einmal ins Spiel.</span></li>
+   <li><strong data-en="Modules do nothing?">Module tun nichts?</strong> <span data-en="If the menu says “Paused · not signed in”, sign in. They then run as soon as you are in a world.">Steht „Pause · nicht angemeldet“ im Menü, melde dich an. Danach laufen sie, sobald du in einer Welt bist.</span></li>
+  </ul>
+  <div class="beside"><div>
+  <h4 data-en="Look up an error number">Fehlernummer nachschlagen</h4>
+  <p data-en="If loading fails, Kasane shows a number. “Help in browser” takes you straight to the matching entry.">Klappt das Laden nicht, zeigt Kasane eine Nummer. „Hilfe im Browser“ führt dich direkt zum passenden Eintrag.</p>
+  <p data-en="If none of this helps, click “Copy report” and send me the text.">Hilft nichts davon, klicke auf „Bericht kopieren“ und schick mir den Text.</p>
+  <a class="textlink" href="kontakt.html"><span data-en="Report a problem">Fehler melden</span><svg><use href="#i-arrow"/></svg></a>
+  </div>
+  <button class="pic" data-pic="fehler"><img src="assets/guide/fehler-de.jpg" data-src="assets/guide/fehler-" width="1100" height="890" loading="lazy" alt="Startfenster mit Fehlernummer und Hilfe-Knopf" data-alt="Kasane window with an error number and help button"></button>
+  </div>
+  <div class="faults">
+<details class="fault" id="K01"><summary><span><b>K01</b> <span data-en="Running programs cannot be read">Laufende Programme nicht lesbar</span></span></summary><p data-en="Kasane is not allowed to see which programs are running, so it cannot find Minecraft.">Kasane darf nicht nachsehen, welche Programme laufen, und findet Minecraft deshalb nicht.</p><ol><li data-en="Restart Kasane.">Starte Kasane neu.</li></ol></details>
+<details class="fault" id="K02"><summary><span><b>K02</b> <span data-en="Kasane cannot store its files">Kasane kann seine Dateien nicht ablegen</span></span></summary><p data-en="Before loading, Kasane stores a few files in its data folder. That did not work. Usually the disk is full or an antivirus program blocks it.">Vor dem Laden legt Kasane einige Dateien in seinem Datenordner ab. Das hat nicht geklappt. Meist ist der Speicher voll oder ein Virenschutz blockiert es.</p><ol><li data-en="Check whether there is free disk space and whether your antivirus program reported anything about Kasane.">Sieh nach, ob noch Speicher frei ist und ob dein Virenschutz etwas zu Kasane gemeldet hat.</li></ol></details>
+<details class="fault" id="K04"><summary><span><b>K04</b> <span data-en="No suitable Java found">Kein passendes Java gefunden</span></span></summary><p data-en="Kasane needs Java 25 to connect to the game. The details list which Java versions were checked.">Kasane braucht Java 25, um sich mit dem Spiel zu verbinden. Welche Java-Versionen geprüft wurden, steht in den Details.</p><ol><li data-en="Start Minecraft 26.3 to 26.4.1 once with the normal Minecraft Launcher, it brings the right Java.">Starte Minecraft 26.3 bis 26.4.1 einmal über den normalen Minecraft-Launcher, er lädt das passende Java mit.</li><li data-en="Or install JDK 25 from adoptium.net (the JDK, not the JRE).">Oder installiere das JDK 25 von adoptium.net (das JDK, nicht die JRE).</li></ol></details>
+<details class="fault" id="K05"><summary><span><b>K05</b> <span data-en="Java does not start">Java startet nicht</span></span></summary><p data-en="The Java that was found could not be started. Often the installation is damaged or an antivirus program blocks it.">Das gefundene Java ließ sich nicht starten. Oft ist die Installation beschädigt oder ein Virenschutz blockiert sie.</p><ol><li data-en="Check whether your antivirus program reported anything about Java or Kasane.">Sieh in deinem Virenschutz nach, ob dort etwas zu Java oder Kasane gemeldet wurde.</li></ol></details>
+<details class="fault" id="K06"><summary><span><b>K06</b> <span data-en="Minecraft does not respond">Minecraft antwortet nicht</span></span></summary><p data-en="The game did not react. Usually it is still loading, or it is stuck.">Das Spiel hat nicht reagiert. Meist lädt es gerade noch oder es hängt.</p><ol><li data-en="Wait until Minecraft runs smoothly again, then try once more.">Warte, bis Minecraft wieder flüssig läuft, und versuche es noch einmal.</li><li data-en="Close Minecraft completely, start it again and wait for the main menu.">Schließe Minecraft ganz, starte es neu und warte auf das Hauptmenü.</li></ol></details>
+<details class="fault" id="K07"><summary><span><b>K07</b> <span data-en="Minecraft was closed">Minecraft wurde beendet</span></span></summary><p data-en="The game was no longer running while loading. It was closed or it crashed.">Das Spiel lief beim Laden nicht mehr. Es wurde geschlossen oder ist abgestürzt.</p><ol><li data-en="Start Minecraft again and try once more.">Starte Minecraft neu und versuche es noch einmal.</li><li data-en="If it crashes again, send along the newest file from your game&#x27;s “crash-reports” folder.">Stürzt es dabei wieder ab, schick die neueste Datei aus dem Ordner „crash-reports“ deines Spiels mit.</li></ol></details>
+<details class="fault" id="K08"><summary><span><b>K08</b> <span data-en="Windows or macOS denies access">Windows oder macOS verweigert den Zugriff</span></span></summary><p data-en="Minecraft runs with different rights than Kasane, for example as administrator, or under another user.">Minecraft läuft mit anderen Rechten als Kasane, zum Beispiel als Administrator, oder unter einem anderen Benutzer.</p><ol><li data-en="Close Minecraft and the launcher.">Schließe Minecraft und den Launcher.</li><li data-en="Start both normally and in the same user account, without “Run as administrator”.">Starte beides normal und im selben Benutzerkonto, also ohne „Als Administrator ausführen“.</li></ol></details>
+<details class="fault" id="K09"><summary><span><b>K09</b> <span data-en="The game refuses the connection">Das Spiel lehnt die Verbindung ab</span></span></summary><p data-en="This game&#x27;s Java does not accept connections from outside. Either it is still starting, or the launcher does not allow loading.">Das Java dieses Spiels nimmt keine Verbindung von außen an. Entweder startet es noch, oder der Launcher erlaubt das Laden nicht.</p><ol><li data-en="Wait until you see the main menu, then try once more.">Warte, bis das Hauptmenü zu sehen ist, und versuche es noch einmal.</li><li data-en="If nothing changes, it does not work with this launcher. Start Minecraft 26.3 to 26.4.1 with the normal Minecraft Launcher.">Bleibt es dabei, geht es mit diesem Launcher nicht. Starte Minecraft 26.3 bis 26.4.1 über den normalen Minecraft-Launcher.</li></ol></details>
+<details class="fault" id="K10"><summary><span><b>K10</b> <span data-en="The game did not accept Kasane">Kasane wurde vom Spiel nicht angenommen</span></span></summary><p data-en="The connection works, but the game&#x27;s Java could not start Kasane.">Die Verbindung steht, aber das Java des Spiels konnte Kasane nicht starten.</p><ol><li data-en="Close Minecraft completely, start it again and wait for the main menu.">Schließe Minecraft ganz, starte es neu und warte auf das Hauptmenü.</li></ol></details>
+<details class="fault" id="K11"><summary><span><b>K11</b> <span data-en="No answer from Kasane">Keine Antwort von Kasane</span></span></summary><p data-en="Kasane was handed over but did not report back from the game.">Kasane wurde übergeben, hat sich aus dem Spiel aber nicht gemeldet.</p><ol><li data-en="Press Right Shift in the game. If the menu opens, everything is fine.">Drücke im Spiel die rechte Umschalttaste. Öffnet sich das Menü, ist alles in Ordnung.</li><li data-en="Close Minecraft completely, start it again and wait for the main menu.">Schließe Minecraft ganz, starte es neu und warte auf das Hauptmenü.</li></ol></details>
+<details class="fault" id="K12"><summary><span><b>K12</b> <span data-en="Minecraft is still starting">Minecraft startet noch</span></span></summary><p data-en="The game is not ready for Kasane to be loaded yet.">Das Spiel ist noch nicht so weit, dass Kasane geladen werden kann.</p><ol><li data-en="Wait until you see the main menu, then try once more.">Warte, bis das Hauptmenü zu sehen ist, und versuche es noch einmal.</li></ol></details>
+<details class="fault" id="K13"><summary><span><b>K13</b> <span data-en="kasane.jar is damaged">kasane.jar ist beschädigt</span></span></summary><p data-en="Parts of the file are missing. The download was probably incomplete.">In der Datei fehlen Teile. Der Download war vermutlich unvollständig.</p><ol><li data-en="Download Kasane again and start it once more.">Lade Kasane neu herunter und starte es noch einmal.</li></ol></details>
+<details class="fault" id="K14"><summary><span><b>K14</b> <span data-en="Kasane is already loaded">Kasane ist schon geladen</span></span></summary><p data-en="Kasane is already running in this game, there is nothing left to do.">In diesem Spiel läuft Kasane bereits, du musst nichts mehr tun.</p><ol><li data-en="Press Right Shift in the game to open the menu.">Drücke im Spiel die rechte Umschalttaste, sie öffnet das Menü.</li></ol></details>
+<details class="fault" id="K15"><summary><span><b>K15</b> <span data-en="A different version was already loaded">Eine andere Version war schon geladen</span></span></summary><p data-en="Another Kasane version ran in this game before. The two do not work together.">In diesem Spiel lief vorher eine andere Kasane-Version. Beide zusammen gehen nicht.</p><ol><li data-en="Close Minecraft completely, start it again and wait for the main menu.">Schließe Minecraft ganz, starte es neu und warte auf das Hauptmenü.</li><li data-en="Then load only this version.">Lade danach nur diese Version.</li></ol></details>
+<details class="fault" id="K16"><summary><span><b>K16</b> <span data-en="Wrong Minecraft version">Falsche Minecraft-Version</span></span></summary><p data-en="Kasane does not work with this Minecraft version.">Mit dieser Minecraft-Version läuft Kasane nicht.</p><ol><li data-en="Choose Minecraft 26.3, 26.4 or 26.4.1 in the launcher and restart the game.">Wähle im Launcher Minecraft 26.3, 26.4 oder 26.4.1 aus und starte das Spiel neu.</li></ol></details>
+<details class="fault" id="K17"><summary><span><b>K17</b> <span data-en="Kasane does not fit this game">Kasane passt nicht zu diesem Spiel</span></span></summary><p data-en="Kasane attaches to certain places in the game, and some of them are missing. Usually a mod has changed them.">Kasane hängt sich an bestimmte Stellen im Spiel, und davon fehlen welche. Meist hat eine Mod sie verändert.</p><ol><li data-en="Start Minecraft without mods and try once more.">Starte Minecraft ohne Mods und versuche es noch einmal.</li><li data-en="If that works, switch your mods back on one by one to find the one that interferes.">Klappt es so, schalte deine Mods nacheinander wieder ein. So findest du die störende.</li></ol></details>
+<details class="fault" id="K18"><summary><span><b>K18</b> <span data-en="Kasane could not start">Kasane konnte nicht starten</span></span></summary><p data-en="An error occurred during startup. Kasane removed itself from the game again.">Beim Starten trat ein Fehler auf. Kasane hat sich wieder aus dem Spiel entfernt.</p><ol><li data-en="Close Minecraft completely, start it again and wait for the main menu.">Schließe Minecraft ganz, starte es neu und warte auf das Hauptmenü.</li></ol></details>
+<details class="fault" id="K99"><summary><span><b>K99</b> <span data-en="Unknown error">Unbekannter Fehler</span></span></summary><p data-en="Kasane does not know this error yet. The report contains everything needed to find it.">Diesen Fehler kennt Kasane noch nicht. Der Bericht enthält alles, um ihn zu finden.</p><ol><li data-en="Close Minecraft completely, start it again and wait for the main menu.">Schließe Minecraft ganz, starte es neu und warte auf das Hauptmenü.</li></ol></details>
+</div>
+ </section>
+ </div>
+ </div>
+</section>
+ <section data-page="index" hidden class="wrap section answers" id="faq">
+  <div><h2 data-en="Common questions">Häufige Fragen</h2></div>
+  <div>
+   <details><summary data-en="Is Kasane free?">Ist Kasane kostenlos?</summary><p data-en="Yes. You can download Kasane for free. You need your own copy of Minecraft Java Edition to play.">Ja, du kannst Kasane kostenlos herunterladen. Zum Spielen brauchst du eine eigene Minecraft Java Edition.</p></details>
+   <details><summary data-en="Can I use Kasane on any server?">Darf ich Kasane auf jedem Server nutzen?</summary><p data-en="Server rules vary. Some servers ban automation, combat assistance or modified clients. Check the rules first and use Kasane only where it is allowed.">Das hängt von den Serverregeln ab. Manche Server verbieten Automatikfunktionen, Kampfhilfen oder bestimmte Clients. Prüfe vorher die Regeln und nutze Kasane nur dort, wo es erlaubt ist.</p></details>
+   <details><summary data-en="How do I update Kasane?">Wie aktualisiere ich Kasane?</summary><p data-en="Close Minecraft, download the latest stable build and replace the old file. Your settings carry over, and on Windows your sign-in does too.">Schließe Minecraft, lade die aktuelle stabile Version herunter und ersetze die alte Datei. Deine Einstellungen bleiben erhalten, unter Windows auch die Anmeldung.</p></details>
+   <details><summary data-en="How do I use chat and friends?">Wie funktionieren Chat und Freunde?</summary><p data-en="Open Chat in the game, register, enter the confirmation code from your email and choose a profile name. Use a unique password. English is available from beta 0.9.24.">Registriere dich im Spiel unter „Chat“, gib den Bestätigungscode aus der E-Mail ein und wähle einen Profilnamen. Verwende ein eigenes Passwort. Auf Englisch gibt es Kasane ab der Beta 0.9.24.</p></details>
+   <details><summary data-en="Is the shader included?">Ist der Shader enthalten?</summary><p><span data-en="The screenshots use a separate shader called">Die Spielbilder verwenden den separat erhältlichen Shader</span> <a href="https://modrinth.com/shader/complementary-reimagined">Complementary Reimagined</a>. <span data-en="The trailer also contains animated film scenes.">Der Trailer enthält zusätzlich animierte Filmszenen.</span></p></details>
+  </div>
+ </section>
+<section data-page="kontakt" hidden class="wrap sub contact">
+ <h2 data-en="Work with Jules">Mit Jules zusammenarbeiten</h2>
+ <p data-en="Want to contribute a design, test a launcher or help develop Kasane? Tell Jules what you’d like to work on. Feel free to include an example.">Du möchtest ein Design beisteuern, einen Launcher testen oder Kasane mitentwickeln? Schreib Jules kurz, woran du arbeiten möchtest. Ein Beispiel kannst du gern mitschicken.</p>
+ <a class="btn primary" href="mailto:julius@fslj.de?subject=Kasane">julius@fslj.de <svg><use href="#i-ext"/></svg></a>
+ <h3 data-en="Private repository">Privates Repository</h3>
+ <p data-en="For a development collaboration, include your GitHub username. Jules can invite you to the private repository after you agree on a task.">Für die Mitarbeit am Code kannst du deinen GitHub-Namen angeben. Wenn ihr eine Aufgabe vereinbart habt, kann Jules dich ins private Repository einladen.</p>
+ <h3 data-en="Reporting a problem?">Fehler gefunden?</h3>
+ <p data-en="Include your operating system, Minecraft version, Kasane version, launcher and steps to reproduce the issue. Remove personal data from reports first.">Nenne Betriebssystem, Minecraft- und Kasane-Version, Launcher und die Schritte bis zum Fehler. Entferne persönliche Daten aus Berichten, bevor du sie sendest.</p>
+</section>
+  <div class="wrap hero-foot">
+   <button id="replay"><svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/></svg><span data-en="Replay intro">Intro wiederholen</span></button>
+   <button id="audio" aria-pressed="false"><svg><use href="#i-audio"/></svg><span>Sound aus</span></button>
+   <div id="volume-control" hidden>
+    <input id="volume" type="range" min="0" max="100" step="1" value="18" aria-label="Musiklautstärke" data-label="Music volume">
+    <output for="volume" id="volume-value">18%</output>
+   </div>
+  </div>
+</main>
+<footer><div class="wrap">
+ <div class="end"><a href="./" class="brand"><img width="42" height="42" src="assets/img/fox.png" alt="">KASANE</a><a href="kontakt.html" data-en="Contact">Kontakt</a><a href="https://github.com/Julio-de/Kasane-Releases">GitHub</a><a href="https://github.com/Julio-de/Kasane-Releases/releases">Releases</a><a href="#top" class="up" aria-label="Nach oben" data-label="Back to top"><svg><use href="#i-arrow"/></svg></a></div>
+ <p data-en="An independent project by Julius. Not affiliated with Mojang or Microsoft.">Ein unabhängiges Projekt von Julius. Kasane gehört nicht zu Mojang oder Microsoft.</p>
+ <p data-en="重ね, kasane: layered on top of one another.">重ね, kasane: übereinandergelegt.</p>
+</div></footer>
+<dialog id="gallery" aria-label="Screenshots">
+ <div class="viewer">
+  <button class="circle close" aria-label="Schließen" data-label="Close"><svg><use href="#i-close"/></svg></button>
+  <img id="shot" alt="">
+  <div class="caption"><div aria-live="polite"><span id="count"></span><strong id="caption"></strong></div>
+   <button class="circle prev" data-step="-1" aria-label="Zurück" data-label="Previous"><svg><use href="#i-arrow"/></svg></button>
+   <button class="circle" data-step="1" aria-label="Weiter" data-label="Next"><svg><use href="#i-arrow"/></svg></button>
+  </div>
+ </div>
+</dialog>
+</body></html>
