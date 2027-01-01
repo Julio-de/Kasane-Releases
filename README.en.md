@@ -34,7 +34,7 @@ Kasane lets you dress your Minecraft character in a Japanese-inspired outfit, ar
 
 ## Pick your wings
 
-Choose from nine designs. Your Kasane friends see your outfit on any server.
+Choose from nine designs, then add a katana on your belt, a bow on your back or a kabuto helmet. Your Kasane friends see your outfit on any server.
 
 ![Five friends wearing different Kasane outfits](bilder/gruppe.jpg)
 
@@ -59,6 +59,7 @@ Press **Right Shift** to open the menu. Search for a module and assign a key. Cl
 ![The Kasane menu in column view](bilder/menue-shader.jpg)
 
 - Move, recolor and resize HUD elements. Choose your own crosshair.
+- Start from one of eight presets with modules, keys and HUD, or share your own profile as a code.
 - Set waypoints, check light levels and zoom in on distant landmarks.
 - Start a group chat, share pictures and ping a place in the world.
 
@@ -100,7 +101,7 @@ The screenshots use [Complementary Reimagined](https://modrinth.com/shader/compl
 
 If the launcher shows an error number, **Help in browser** takes you to the [matching fix](https://julio-de.github.io/Kasane-Releases/anleitung.html?lang=en#hilfe). If that does not solve it, select **Copy report**. Review the report and remove personal information before sharing it. Include your Minecraft version and what happened.
 
-If 0.9.25 causes trouble, you can go back to [0.9.20](https://github.com/Julio-de/Kasane-Releases/releases/tag/v0.9.20) at any time. That version is for Windows only and in German.
+If 0.9.26 causes trouble, you can go back to [0.9.25](https://github.com/Julio-de/Kasane-Releases/releases/tag/v0.9.25) at any time. On Windows, [0.9.20](https://github.com/Julio-de/Kasane-Releases/releases/tag/v0.9.20) works too, but it is only in German.
 
 For a specific version, open [Releases](https://github.com/Julio-de/Kasane-Releases/releases) and look for **Kasane.exe** or **Kasane-mac.zip** under **Assets**. GitHub’s automatic source archives contain the release page and its images.
 
