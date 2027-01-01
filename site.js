@@ -235,7 +235,38 @@ $('#slice').addEventListener('input',e=>$('#compare').style.setProperty('--x',e.
 
 // Trailer: lädt erst beim Abspielen, auf kleinen Bildschirmen die kleinere Datei
 const film=$('#film'),playFilm=$('#play');
+// The short preview has no audio track. Leave the full player untouched until click.
+const preview=document.createElement('video');
+preview.className='teaser-film';
+preview.muted=true;
+preview.playsInline=true;
+preview.setAttribute('aria-hidden','true');
+film.after(preview);
+let inFrame=false,previewDone=false;
+function syncPreview(){
+ if(!inFrame||document.hidden||still.matches||previewDone||navigator.connection?.saveData){
+  preview.pause();
+  preview.classList.remove('show');
+  return;
+ }
+ if(!preview.src)preview.src='assets/video/preview.mp4';
+ preview.play().catch(()=>preview.classList.remove('show'));
+}
+function finishPreview(){
+ previewDone=true;
+ syncPreview();
+}
+preview.onplaying=()=>{if(!preview.paused)preview.classList.add('show')};
+preview.onended=finishPreview;
+preview.onerror=finishPreview;
+new IntersectionObserver(entries=>{
+ inFrame=entries.at(-1).intersectionRatio>=.3;
+ syncPreview();
+},{threshold:[0,.3]}).observe(film);
+document.addEventListener('visibilitychange',syncPreview);
+still.addEventListener('change',syncPreview);
 function startFilm(){
+ finishPreview();
  if(audioOn)sound.click();
  if(!film.src)film.src='assets/video/trailer'+(Math.min(innerWidth,innerHeight)<700?'-720':'')+'.mp4';
  film.controls=true;playFilm.hidden=true;film.play().catch(()=>{});film.focus();
@@ -422,3 +453,22 @@ glowMode.addEventListener('change',syncHalo);
 document.documentElement.addEventListener('pointerleave',hideHalo);
 window.addEventListener('blur',hideHalo);
 syncHalo();
+
+// Animate on the first approach from below. Never hide content while waiting.
+const entrances=new IntersectionObserver(entries=>{
+ for(const entry of entries){
+  if(!entry.isIntersecting)continue;
+  const el=entry.target;
+  entrances.unobserve(el);
+  if(still.matches||entry.boundingClientRect.top<innerHeight*.28||el.matches(':focus-within'))continue;
+  const media=el.matches('.stage,.compare,.strip,.film,.shot,.look');
+  const motion=el.animate([
+   {opacity:0,transform:media?'translateY(32px) scale(.978)':'translateY(24px)'},
+   {opacity:1,transform:'none'}
+  ],{duration:media?880:680,easing:'cubic-bezier(.2,.72,.24,1)'});
+  const stop=()=>motion.cancel();
+  still.addEventListener('change',stop);
+  motion.finished.catch(()=>{}).finally(()=>still.removeEventListener('change',stop));
+ }
+},{rootMargin:'0px 0px -5% 0px'});
+all('.film,.head,.stage,#modulepanel,.compare,.shot,.strip,.answers,.get,.steps,.compat,.part,.look,.extra,.contact h3').forEach(el=>entrances.observe(el));
