@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kasane · Cosmetics</title>
-<meta name="description" content="Kasane ist ein kostenloser Client für Minecraft Java unter Windows: Module für Kampf, Bewegung, Automatik und Sicht, japanische Bekleidung und ein Chat mit deinen Freunden.">
+<meta name="description" content="Kasane ist ein kostenloser Client für Minecraft Java auf Windows und Mac: Module für Kampf, Bewegung, Automatik und Sicht, japanische Bekleidung und ein Chat mit deinen Freunden.">
 <meta name="theme-color" content="#110e15">
 <meta property="og:title" content="Kasane — Minecraft Java Client">
 <meta property="og:description" content="Kampf, Bewegung, Automatik, japanische Bekleidung und Chat mit Freunden.">
@@ -15,7 +15,7 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/manrope.woff2">
 <link rel="stylesheet" href="styles.css?v=7">
 <script src="modules.js?v=1" defer></script>
-<script src="site.js?v=6" defer></script>
+<script src="site.js?v=7" defer></script>
 </head>
 <body id="top" data-route="cosmetics">
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
@@ -80,7 +80,7 @@
      <a class="btn primary" href="downloads.html" data-en="Download Kasane">Kasane laden</a>
      <a class="btn plain" href="#trailer" id="to-film"><svg><use href="#i-play"/></svg><span data-en="Watch trailer">Trailer ansehen</span></a>
     </div>
-    <p class="meta"><a href="https://github.com/Julio-de/Kasane-Releases/releases/latest" class="version">v0.9.20</a><span>Windows 10 / 11</span><span data-en="Minecraft 26.3 to 26.4.1">Minecraft 26.3 bis 26.4.1</span></p>
+    <p class="meta"><a href="https://github.com/Julio-de/Kasane-Releases/releases/latest" class="version">v0.9.20</a><span>Windows · Mac</span><span data-en="Minecraft 26.3 to 26.4.1">Minecraft 26.3 bis 26.4.1</span></p>
    </div>
   </div>
  </section>
@@ -154,11 +154,14 @@
   <div><h3>Windows</h3><p><span class="version">v0.9.20</span>, <span data-en="for Windows 10 and 11, 64-bit">für Windows 10 und 11, 64 Bit</span></p></div>
   <a class="btn primary" href="https://github.com/Julio-de/Kasane-Releases/releases/latest/download/Kasane.exe" data-en="Download Kasane.exe">Kasane.exe laden</a>
  </div>
- <p class="notice" data-en="The Windows file is unsigned. Keep Windows security enabled and check your server’s rules before playing.">Die Windows-Datei ist unsigniert. Lass die Windows-Schutzfunktionen aktiviert und prüfe vor dem Spielen die Regeln deines Servers.</p>
+ <div class="get mac">
+  <div><h3>Mac <small>Beta</small></h3><p><span id="macversion">v0.9.24-beta</span>, <span data-en="for Apple silicon (M1 or later)">für Macs mit Apple-Chip (ab M1)</span></p></div>
+  <a class="btn plain" id="mac" href="https://github.com/Julio-de/Kasane-Releases/releases/download/v0.9.24-beta/Kasane-mac.zip" data-en="Download for Mac">Für den Mac laden</a>
+ </div>
+ <p class="notice" data-en="Both files are unsigned. Keep your system’s security features enabled and check your server’s rules before playing.">Beide Dateien sind unsigniert. Lass die Schutzfunktionen deines Systems aktiviert und prüfe vor dem Spielen die Regeln deines Servers.</p>
  <ul class="other">
   <li><strong data-en="Beta">Beta</strong><span data-en="New features first, with less testing">Neues zuerst, dafür weniger getestet</span><a id="beta" class="textlink" href="https://github.com/Julio-de/Kasane-Releases/releases/tag/v0.9.24-beta">v0.9.24-beta</a></li>
   <li><strong data-en="All versions">Alle Versionen</strong><span data-en="Release notes and checksums">Änderungen und Prüfsummen</span><a class="textlink" href="https://github.com/Julio-de/Kasane-Releases/releases">GitHub<svg><use href="#i-ext"/></svg></a></li>
-  <li><strong>macOS</strong><span data-en="Internal tests only, no public download yet">Bisher nur intern getestet, noch kein öffentlicher Download</span></li>
  </ul>
 </section>
 <section data-page="downloads" hidden class="wrap section setup" id="installation">
@@ -166,8 +169,9 @@
   <ol class="steps">
    <li><h3 data-en="Download Kasane">Kasane herunterladen</h3><p data-en="One file, no installer. Your browser may warn about it because it is unsigned.">Eine Datei, kein Installationsprogramm. Dein Browser warnt vielleicht, weil sie unsigniert ist.</p></li>
    <li><h3 data-en="Enter a world">Welt betreten</h3><p data-en="Start Minecraft Java Edition 26.3, 26.4 or 26.4.1. Enter a world before opening Kasane.">Starte Minecraft Java Edition 26.3, 26.4 oder 26.4.1. Betritt eine Welt, bevor du Kasane öffnest.</p></li>
-   <li><h3 data-en="Load Kasane">Kasane laden</h3><p data-en="Open Kasane.exe, select the game and click “Kasane laden”. Press Right Shift to open the menu.">Öffne Kasane.exe, wähle das Spiel und klicke auf „Kasane laden“. Mit der rechten Umschalttaste öffnest du das Menü.</p></li>
+   <li><h3 data-en="Load Kasane">Kasane laden</h3><p data-en="Open Kasane, select the game and click “Kasane laden”. Press Right Shift to open the menu.">Öffne Kasane, wähle das Spiel und klicke auf „Kasane laden“. Mit der rechten Umschalttaste öffnest du das Menü.</p></li>
   </ol>
+  <div class="macnote"><h3 data-en="First start on a Mac">Erster Start auf dem Mac</h3><p data-en="Unzip the download and move Kasane to your Applications folder. macOS blocks the first launch because Apple has not checked the app. If you trust it, allow it under System Settings → Privacy &amp; Security. You sign in to the chat again each time you start the game.">Entpacke den Download und zieh Kasane in den Ordner „Programme“. Beim ersten Öffnen blockiert macOS die App, weil Apple sie nicht geprüft hat. Wenn du ihr vertraust, gibst du sie unter Systemeinstellungen → Datenschutz &amp; Sicherheit frei. Im Chat meldest du dich nach jedem Spielstart neu an.</p></div>
 </section>
 <section data-page="downloads" hidden class="wrap section sub compat">
  <h2 data-en="Which setups work?">Was läuft womit?</h2>
@@ -185,7 +189,7 @@
   <div>
    <details><summary data-en="Is Kasane free?">Ist Kasane kostenlos?</summary><p data-en="Yes. You can download Kasane for free. You need your own copy of Minecraft Java Edition to play.">Ja, du kannst Kasane kostenlos herunterladen. Zum Spielen brauchst du eine eigene Minecraft Java Edition.</p></details>
    <details><summary data-en="Can I use Kasane on any server?">Darf ich Kasane auf jedem Server nutzen?</summary><p data-en="Server rules vary. Some servers ban automation, combat assistance or modified clients. Check the rules first and use Kasane only where it is allowed.">Das hängt von den Serverregeln ab. Manche Server verbieten Automatikfunktionen, Kampfhilfen oder bestimmte Clients. Prüfe vorher die Regeln und nutze Kasane nur dort, wo es erlaubt ist.</p></details>
-   <details><summary data-en="How do I update Kasane?">Wie aktualisiere ich Kasane?</summary><p data-en="Close Minecraft, download the latest stable build and replace your old Kasane.exe. Your settings and sign-in carry over.">Schließe Minecraft, lade die aktuelle stabile Version herunter und ersetze die alte Kasane.exe. Einstellungen und Anmeldung bleiben erhalten.</p></details>
+   <details><summary data-en="How do I update Kasane?">Wie aktualisiere ich Kasane?</summary><p data-en="Close Minecraft, download the latest stable build and replace the old file. Your settings carry over, and on Windows your sign-in does too.">Schließe Minecraft, lade die aktuelle stabile Version herunter und ersetze die alte Datei. Deine Einstellungen bleiben erhalten, unter Windows auch die Anmeldung.</p></details>
    <details><summary data-en="How do I use chat and friends?">Wie funktionieren Chat und Freunde?</summary><p data-en="Open Chat in the game, register, enter the confirmation code from your email and choose a profile name. Use a unique password. English is available from beta 0.9.24.">Registriere dich im Spiel unter „Chat“, gib den Bestätigungscode aus der E-Mail ein und wähle einen Profilnamen. Verwende ein eigenes Passwort. Auf Englisch gibt es Kasane ab der Beta 0.9.24.</p></details>
    <details><summary data-en="Is the shader included?">Ist der Shader enthalten?</summary><p><span data-en="The screenshots use a separate shader called">Die Spielbilder verwenden den separat erhältlichen Shader</span> <a href="https://modrinth.com/shader/complementary-reimagined">Complementary Reimagined</a>. <span data-en="The trailer also contains animated film scenes.">Der Trailer enthält zusätzlich animierte Filmszenen.</span></p></details>
   </div>

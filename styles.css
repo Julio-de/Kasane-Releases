@@ -182,6 +182,9 @@ body:not([data-route=index]) main{padding-top:var(--nav)}
 .sub p,.sub dd{color:var(--muted);max-width:68ch}
 .get{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;margin:36px calc(var(--step)*2) 0 0;padding:clamp(22px,3vw,42px);background:#231d2d;box-shadow:var(--step) var(--step) 0 var(--a),calc(var(--step)*2) calc(var(--step)*2) 0 var(--b)}
 .get h3{font-size:clamp(28px,3vw,44px);letter-spacing:-.035em}
+.get.mac{margin-top:calc(var(--step)*2 + 20px);--a:#3c3548;--b:#2a2533;background:#1a1621}
+.get small{font-size:.42em;font-weight:600;letter-spacing:0;color:var(--muted);margin-left:.3em}
+.macnote{margin-top:36px;padding-top:22px;border-top:1px solid var(--line);max-width:74ch}.macnote p{color:var(--muted);margin-top:8px}
 .sub .notice{font-size:15px;margin:calc(var(--step)*2 + 24px) 0 0}
 .other{list-style:none;margin-top:44px;border-bottom:1px solid var(--line)}
 .other li{display:grid;grid-template-columns:1fr 2fr 130px;gap:4px 24px;padding:18px 0;border-top:1px solid var(--line);align-items:center}

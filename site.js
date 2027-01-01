@@ -263,7 +263,7 @@ wings.forEach(([file,title],i)=>{
 function translate(lang){
  english=lang==='en';
  document.documentElement.lang=lang;
- document.title=english?'Kasane – Minecraft Java Client for Windows':'Kasane – Minecraft Java Client für Windows';
+ document.title=english?'Kasane – Minecraft Java Client for Windows and Mac':'Kasane – Minecraft Java Client für Windows und Mac';
  all('[data-en]').forEach(n=>n.textContent=n.dataset[lang]);
  all('[data-label]').forEach(n=>n.setAttribute('aria-label',english?n.dataset.label:n.dataset.original));
  all('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
@@ -293,6 +293,8 @@ if(location.protocol==='https:'){
   const ready=list.filter(x=>!x.draft&&x.assets?.some(a=>a.name==='Kasane.exe'));
   const stable=ready.find(x=>!x.prerelease&&/^v\d+\.\d+\.\d+$/.test(x.tag_name));
   const beta=ready.find(x=>x.prerelease&&/^v\d+\.\d+\.\d+-beta$/.test(x.tag_name));
+  const mac=list.find(x=>!x.draft&&x.assets?.some(a=>a.name==='Kasane-mac.zip'));
+  if(mac){$('#mac').href=mac.assets.find(a=>a.name==='Kasane-mac.zip').browser_download_url;$('#macversion').textContent=mac.tag_name}
   if(stable)all('.version').forEach(n=>n.textContent=stable.tag_name);
   const parts=x=>x.tag_name.match(/\d+/g).map(Number);
   const newer=beta&&(!stable||parts(beta).map((n,i)=>n-parts(stable)[i]).find(Boolean)>0);
